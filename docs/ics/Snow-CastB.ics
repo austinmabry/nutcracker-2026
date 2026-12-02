@@ -26,8 +26,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:550f14e6a3d040e2@nutcracker2026
-DTSTAMP:20261124T100719Z
-SEQUENCE:2026112410
+DTSTAMP:20261202T030745Z
+SEQUENCE:2026120203
 DTSTART;TZID=America/Chicago:20260912T140000
 DTEND;TZID=America/Chicago:20260912T150000
 SUMMARY:Nutcracker: Snow (1st rehearsal – MANDATORY)
@@ -47,8 +47,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dc38018ba3932adb@nutcracker2026
-DTSTAMP:20261124T100719Z
-SEQUENCE:2026112410
+DTSTAMP:20261202T030745Z
+SEQUENCE:2026120203
 DTSTART;TZID=America/Chicago:20260919T140000
 DTEND;TZID=America/Chicago:20260919T150000
 SUMMARY:Nutcracker: Snow
@@ -68,8 +68,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dc38018ba3932adb@nutcracker2026
-DTSTAMP:20261124T100719Z
-SEQUENCE:2026112410
+DTSTAMP:20261202T030745Z
+SEQUENCE:2026120203
 DTSTART;TZID=America/Chicago:20260919T160000
 DTEND;TZID=America/Chicago:20260919T170000
 SUMMARY:Nutcracker: Snow (Costume fitting – MANDATORY)
@@ -89,8 +89,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:abfd893b7bc37ab9@nutcracker2026
-DTSTAMP:20261124T100719Z
-SEQUENCE:2026112410
+DTSTAMP:20261202T030745Z
+SEQUENCE:2026120203
 DTSTART;TZID=America/Chicago:20260926T140000
 DTEND;TZID=America/Chicago:20260926T150000
 SUMMARY:Nutcracker: Snow
@@ -110,8 +110,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:659dbb8368404dc0@nutcracker2026
-DTSTAMP:20261124T100719Z
-SEQUENCE:2026112410
+DTSTAMP:20261202T030745Z
+SEQUENCE:2026120203
 DTSTART;TZID=America/Chicago:20261002T163000
 DTEND;TZID=America/Chicago:20261002T183000
 SUMMARY:Nutcracker: Fittings\, As Called (Costume fitting – as called)
@@ -132,8 +132,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6ff1e748ec8b2929@nutcracker2026
-DTSTAMP:20261124T100719Z
-SEQUENCE:2026112410
+DTSTAMP:20261202T030745Z
+SEQUENCE:2026120203
 DTSTART;TZID=America/Chicago:20261003T140000
 DTEND;TZID=America/Chicago:20261003T150000
 SUMMARY:Nutcracker: Snow
@@ -153,8 +153,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ca519bda394694a7@nutcracker2026
-DTSTAMP:20261124T100719Z
-SEQUENCE:2026112410
+DTSTAMP:20261202T030745Z
+SEQUENCE:2026120203
 DTSTART;TZID=America/Chicago:20261010T140000
 DTEND;TZID=America/Chicago:20261010T150000
 SUMMARY:Nutcracker: Snow
@@ -174,8 +174,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4a6756297fcf586f@nutcracker2026
-DTSTAMP:20261124T100719Z
-SEQUENCE:2026112410
+DTSTAMP:20261202T030745Z
+SEQUENCE:2026120203
 DTSTART;TZID=America/Chicago:20261017T140000
 DTEND;TZID=America/Chicago:20261017T150000
 SUMMARY:Nutcracker: Snow
@@ -195,8 +195,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c80cb54d69b3e214@nutcracker2026
-DTSTAMP:20261124T100719Z
-SEQUENCE:2026112410
+DTSTAMP:20261202T030745Z
+SEQUENCE:2026120203
 DTSTART;TZID=America/Chicago:20261031T140000
 DTEND;TZID=America/Chicago:20261031T150000
 SUMMARY:Nutcracker: Snow
@@ -216,8 +216,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:448c5a54395dd4c5@nutcracker2026
-DTSTAMP:20261124T100719Z
-SEQUENCE:2026112410
+DTSTAMP:20261202T030745Z
+SEQUENCE:2026120203
 DTSTART;TZID=America/Chicago:20261107T140000
 DTEND;TZID=America/Chicago:20261107T150000
 SUMMARY:Nutcracker: Snow
@@ -237,8 +237,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0c1232ec0cb01d53@nutcracker2026
-DTSTAMP:20261124T100719Z
-SEQUENCE:2026112410
+DTSTAMP:20261202T030745Z
+SEQUENCE:2026120203
 DTSTART;TZID=America/Chicago:20261114T140000
 DTEND;TZID=America/Chicago:20261114T150000
 SUMMARY:Nutcracker: Snow
@@ -258,8 +258,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:298408371da65240@nutcracker2026
-DTSTAMP:20261124T100719Z
-SEQUENCE:2026112410
+DTSTAMP:20261202T030745Z
+SEQUENCE:2026120203
 DTSTART;TZID=America/Chicago:20261121T140000
 DTEND;TZID=America/Chicago:20261121T150000
 SUMMARY:Nutcracker: Snow
@@ -279,8 +279,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:07522035ee646491@nutcracker2026
-DTSTAMP:20261124T100719Z
-SEQUENCE:2026112410
+DTSTAMP:20261202T030745Z
+SEQUENCE:2026120203
 DTSTART;TZID=America/Chicago:20261205T140000
 DTEND;TZID=America/Chicago:20261205T150000
 SUMMARY:Nutcracker: Snow (Mandatory – w/ Company)
@@ -300,8 +300,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d8ad4800d5a6ad89@nutcracker2026
-DTSTAMP:20261124T100719Z
-SEQUENCE:2026112410
+DTSTAMP:20261202T030745Z
+SEQUENCE:2026120203
 DTSTART;TZID=America/Chicago:20261208T160000
 DTEND;TZID=America/Chicago:20261208T174500
 SUMMARY:Nutcracker: Spacing Rehearsal Both Casts – Snow Scene (Mandator
@@ -309,16 +309,15 @@ SUMMARY:Nutcracker: Spacing Rehearsal Both Casts – Snow Scene (Mandator
 LOCATION:Robinson Center
 DESCRIPTION:*** THIS DAY ***\nCALL TIME 4:00 PM — be checked in and bac
  kstage by then. ARRIVE BY 3:45 PM.\nOn stage: 4:15 PM–5:45 PM.\nSnow S
- cene (Clara/Nutcracker/Dross\, Nutcracker Prince join at 5:30PM\, Called
-  at 5:15PM)\; No Costumes\, Hair or Makeup.\nMANDATORY — production we
- ek.\n\n*** STANDING RULES ***\nBA: Call Time is the time dancers should 
- be check-in and backstage - Arrive 15 minutes before Call Time.\nBA: Man
- datory Rehearsals (1st Rehearsal\, Rehearsals after Thanksgiving and Pro
- duction Week Rehearsals and Performances).\nAll Casts are called unless 
- a cast is named.\nSUBJECT TO CHANGE — the BA master schedule\, the wee
- kly BA emails and the BA portal are the official source. Master: https:/
- /docs.google.com/spreadsheets/d/1xWFCPfY5m0aK9d5dnxvALNre-6-N7Cl0kkw24rv
- m6cE/
+ cene (Clara/Nutcracker Prince join at 5:30PM\, Called at 5:15PM)\; No Co
+ stumes\, Hair or Makeup.\nMANDATORY — production week.\n\n*** STANDING
+  RULES ***\nBA: Call Time is the time dancers should be check-in and bac
+ kstage - Arrive 15 minutes before Call Time.\nBA: Mandatory Rehearsals (
+ 1st Rehearsal\, Rehearsals after Thanksgiving and Production Week Rehear
+ sals and Performances).\nAll Casts are called unless a cast is named.\nS
+ UBJECT TO CHANGE — the BA master schedule\, the weekly BA emails and t
+ he BA portal are the official source. Master: https://docs.google.com/sp
+ readsheets/d/1xWFCPfY5m0aK9d5dnxvALNre-6-N7Cl0kkw24rvm6cE/
 BEGIN:VALARM
 TRIGGER:-PT1H
 ACTION:DISPLAY
@@ -327,8 +326,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3da97edfd4fd7ebc@nutcracker2026
-DTSTAMP:20261124T100719Z
-SEQUENCE:2026112410
+DTSTAMP:20261202T030745Z
+SEQUENCE:2026120203
 DTSTART;TZID=America/Chicago:20261209T153000
 DTEND;TZID=America/Chicago:20261209T170000
 SUMMARY:Nutcracker: Student Matinee Tech Rehearsal – Snow\, Flowers\, C
@@ -352,8 +351,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:92397dfa0fac61a2@nutcracker2026
-DTSTAMP:20261124T100719Z
-SEQUENCE:2026112410
+DTSTAMP:20261202T030745Z
+SEQUENCE:2026120203
 DTSTART;TZID=America/Chicago:20261210T180000
 DTEND;TZID=America/Chicago:20261210T194500
 SUMMARY:Nutcracker: Cast B Dress Rehearsal – ACT I Cast B (Mandatory 
@@ -370,36 +369,36 @@ DESCRIPTION:*** THIS DAY ***\nCALL TIME 6:00 PM — be checked in and bac
  e\, the weekly BA emails and the BA portal are the official source. Mast
  er: https://docs.google.com/spreadsheets/d/1xWFCPfY5m0aK9d5dnxvALNre-6-N
  7Cl0kkw24rvm6cE/\n\n*** COSTUME / HAIR / MAKEUP — Snow ***\nSnow — C
- ostume (you provide): Pink Seamless Tights\, Pink Bloomers\; Shoes: Pink
-  Pointe Shoes w/ ribbons & elastics (clean\, quiet\, unpancacked)\; Make
- up: Full Stage Makeup\; Hair: French Twist\; Accessories (BA provides): 
- Headpiece\nFull Stage Makeup Instruction Sheet:\n• Apply foundation an
- d powder matching skintone\n• Light skin tone eye shadow over entire e
- ye\n• Dark brown eye shadow over crease\n• Medium brown eye shadow b
- lended over brown\n• Black fake eyelashes (note: apply mascara to own 
- lashes before application of fake lashes)\n• Apply eyeliner after lash
- es dry\n• Blush on the cheeks (be sure to apply plenty so dancer doesn
- ’t look washed out in the stage lights)\n• Brown or tan on contour c
- heekbones\, hairline\n• Use a brow pencil (or eyeshadow) to darken the
-  eyebrows\n• Red or Dark Red Lipstick\nDancers of Color may wear flesh
-  tone tights and flesh tone ballet shoes.\nCostume Care Guidelines:\n•
-  Handle costume pieces with care while changing to prevent damage to del
- icate fabrics\n• Promptly notify Ballet Arkansas in the event of costu
- me damage at the point of discovery\, no matter how significant\n• Nev
- er throw costumes or accessories on the floor\, or hang costumes by thei
- r elastic straps\n• Refrain from sitting on the floor while in costume
- \n• Do not attempt to alter\, mend\, clean\, or launder any costume or
-  accessory\n• Never apply stage make-up while in costume and shall tak
- e great care to refrain from smudging make-up on costume during its remo
- val\n• Refrain from the use of spray perfume or cologne while in costu
- me\n• Never wear any garment not assigned to cast member\n• Do not h
- andle or consume food or beverage while in costume\, with the exception 
- of water\n• Do not remove costumes from their assigned dressing rooms 
- or from the theater\n• Remove all bobby pins used to secure head piece
- s and wigs following their use\n• Return all headpieces to their assig
- ned bags\n• Comply fully with any and all updates to Ballet Arkansas
- ’ wardrobe policies\n• Do not pack markers\, paints\, colored drinks
-  or anything that may damage or stain costumes.
+ ostume (you provide): Pink Seamless Tights\, Skin tone leotard\; Shoes: 
+ Pink Pointe Shoes w/ ribbons & elastics (clean\, quiet\, unpancacked)\; 
+ Makeup: Full Stage Makeup\; Hair: French Twist\; Accessories (BA provide
+ s): Headpiece\nFull Stage Makeup Instruction Sheet:\n• Apply foundatio
+ n and powder matching skintone\n• Light skin tone eye shadow over enti
+ re eye\n• Dark brown eye shadow over crease\n• Medium brown eye shad
+ ow blended over brown\n• Black fake eyelashes (note: apply mascara to 
+ own lashes before application of fake lashes)\n• Apply eyeliner after 
+ lashes dry\n• Blush on the cheeks (be sure to apply plenty so dancer d
+ oesn’t look washed out in the stage lights)\n• Brown or tan on conto
+ ur cheekbones\, hairline\n• Use a brow pencil (or eyeshadow) to darken
+  the eyebrows\n• Red or Dark Red Lipstick\nDancers of Color may wear f
+ lesh tone tights and flesh tone ballet shoes.\nCostume Care Guidelines:\
+ n• Handle costume pieces with care while changing to prevent damage to
+  delicate fabrics\n• Promptly notify Ballet Arkansas in the event of c
+ ostume damage at the point of discovery\, no matter how significant\n•
+  Never throw costumes or accessories on the floor\, or hang costumes by 
+ their elastic straps\n• Refrain from sitting on the floor while in cos
+ tume\n• Do not attempt to alter\, mend\, clean\, or launder any costum
+ e or accessory\n• Never apply stage make-up while in costume and shall
+  take great care to refrain from smudging make-up on costume during its 
+ removal\n• Refrain from the use of spray perfume or cologne while in c
+ ostume\n• Never wear any garment not assigned to cast member\n• Do n
+ ot handle or consume food or beverage while in costume\, with the except
+ ion of water\n• Do not remove costumes from their assigned dressing ro
+ oms or from the theater\n• Remove all bobby pins used to secure head p
+ ieces and wigs following their use\n• Return all headpieces to their a
+ ssigned bags\n• Comply fully with any and all updates to Ballet Arkans
+ as’ wardrobe policies\n• Do not pack markers\, paints\, colored drin
+ ks or anything that may damage or stain costumes.
 BEGIN:VALARM
 TRIGGER:-PT1H
 ACTION:DISPLAY
@@ -408,8 +407,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8ca8df58c9581d06@nutcracker2026
-DTSTAMP:20261124T100719Z
-SEQUENCE:2026112410
+DTSTAMP:20261202T030745Z
+SEQUENCE:2026120203
 DTSTART;TZID=America/Chicago:20261211T093000
 DTEND;TZID=America/Chicago:20261211T110000
 SUMMARY:Nutcracker: Cast B School Show @ 10:30 AM – ACT I Cast B (Party
@@ -427,36 +426,36 @@ DESCRIPTION:*** THIS DAY ***\nCALL TIME 9:30 AM — be checked in and bac
  e the official source. Master: https://docs.google.com/spreadsheets/d/1x
  WFCPfY5m0aK9d5dnxvALNre-6-N7Cl0kkw24rvm6cE/\n\n*** COSTUME / HAIR / MAKE
  UP — Snow ***\nSnow — Costume (you provide): Pink Seamless Tights\, 
- Pink Bloomers\; Shoes: Pink Pointe Shoes w/ ribbons & elastics (clean\, 
- quiet\, unpancacked)\; Makeup: Full Stage Makeup\; Hair: French Twist\; 
- Accessories (BA provides): Headpiece\nFull Stage Makeup Instruction Shee
- t:\n• Apply foundation and powder matching skintone\n• Light skin to
- ne eye shadow over entire eye\n• Dark brown eye shadow over crease\n
- • Medium brown eye shadow blended over brown\n• Black fake eyelashes
-  (note: apply mascara to own lashes before application of fake lashes)\n
- • Apply eyeliner after lashes dry\n• Blush on the cheeks (be sure to
-  apply plenty so dancer doesn’t look washed out in the stage lights)\n
- • Brown or tan on contour cheekbones\, hairline\n• Use a brow pencil
-  (or eyeshadow) to darken the eyebrows\n• Red or Dark Red Lipstick\nDa
- ncers of Color may wear flesh tone tights and flesh tone ballet shoes.\n
- Costume Care Guidelines:\n• Handle costume pieces with care while chan
- ging to prevent damage to delicate fabrics\n• Promptly notify Ballet A
- rkansas in the event of costume damage at the point of discovery\, no ma
- tter how significant\n• Never throw costumes or accessories on the flo
- or\, or hang costumes by their elastic straps\n• Refrain from sitting 
- on the floor while in costume\n• Do not attempt to alter\, mend\, clea
- n\, or launder any costume or accessory\n• Never apply stage make-up w
- hile in costume and shall take great care to refrain from smudging make-
- up on costume during its removal\n• Refrain from the use of spray perf
- ume or cologne while in costume\n• Never wear any garment not assigned
-  to cast member\n• Do not handle or consume food or beverage while in 
- costume\, with the exception of water\n• Do not remove costumes from t
- heir assigned dressing rooms or from the theater\n• Remove all bobby p
- ins used to secure head pieces and wigs following their use\n• Return 
- all headpieces to their assigned bags\n• Comply fully with any and all
-  updates to Ballet Arkansas’ wardrobe policies\n• Do not pack marker
- s\, paints\, colored drinks or anything that may damage or stain costume
- s.
+ Skin tone leotard\; Shoes: Pink Pointe Shoes w/ ribbons & elastics (clea
+ n\, quiet\, unpancacked)\; Makeup: Full Stage Makeup\; Hair: French Twis
+ t\; Accessories (BA provides): Headpiece\nFull Stage Makeup Instruction 
+ Sheet:\n• Apply foundation and powder matching skintone\n• Light ski
+ n tone eye shadow over entire eye\n• Dark brown eye shadow over crease
+ \n• Medium brown eye shadow blended over brown\n• Black fake eyelash
+ es (note: apply mascara to own lashes before application of fake lashes)
+ \n• Apply eyeliner after lashes dry\n• Blush on the cheeks (be sure 
+ to apply plenty so dancer doesn’t look washed out in the stage lights)
+ \n• Brown or tan on contour cheekbones\, hairline\n• Use a brow penc
+ il (or eyeshadow) to darken the eyebrows\n• Red or Dark Red Lipstick\n
+ Dancers of Color may wear flesh tone tights and flesh tone ballet shoes.
+ \nCostume Care Guidelines:\n• Handle costume pieces with care while ch
+ anging to prevent damage to delicate fabrics\n• Promptly notify Ballet
+  Arkansas in the event of costume damage at the point of discovery\, no 
+ matter how significant\n• Never throw costumes or accessories on the f
+ loor\, or hang costumes by their elastic straps\n• Refrain from sittin
+ g on the floor while in costume\n• Do not attempt to alter\, mend\, cl
+ ean\, or launder any costume or accessory\n• Never apply stage make-up
+  while in costume and shall take great care to refrain from smudging mak
+ e-up on costume during its removal\n• Refrain from the use of spray pe
+ rfume or cologne while in costume\n• Never wear any garment not assign
+ ed to cast member\n• Do not handle or consume food or beverage while i
+ n costume\, with the exception of water\n• Do not remove costumes from
+  their assigned dressing rooms or from the theater\n• Remove all bobby
+  pins used to secure head pieces and wigs following their use\n• Retur
+ n all headpieces to their assigned bags\n• Comply fully with any and a
+ ll updates to Ballet Arkansas’ wardrobe policies\n• Do not pack mark
+ ers\, paints\, colored drinks or anything that may damage or stain costu
+ mes.
 BEGIN:VALARM
 TRIGGER:-PT1H
 ACTION:DISPLAY
@@ -465,8 +464,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:301ed4f4351843be@nutcracker2026
-DTSTAMP:20261124T100719Z
-SEQUENCE:2026112410
+DTSTAMP:20261202T030745Z
+SEQUENCE:2026120203
 DTSTART;TZID=America/Chicago:20261212T134500
 DTEND;TZID=America/Chicago:20261212T151500
 SUMMARY:Nutcracker: Cast B @ 2:30 PM – ACT I Battle/Snow Cast B (Mandat
@@ -483,36 +482,36 @@ DESCRIPTION:*** THIS DAY ***\nCALL TIME 1:45 PM — be checked in and bac
   portal are the official source. Master: https://docs.google.com/spreads
  heets/d/1xWFCPfY5m0aK9d5dnxvALNre-6-N7Cl0kkw24rvm6cE/\n\n*** COSTUME / H
  AIR / MAKEUP — Snow ***\nSnow — Costume (you provide): Pink Seamless
-  Tights\, Pink Bloomers\; Shoes: Pink Pointe Shoes w/ ribbons & elastics
-  (clean\, quiet\, unpancacked)\; Makeup: Full Stage Makeup\; Hair: Frenc
- h Twist\; Accessories (BA provides): Headpiece\nFull Stage Makeup Instru
- ction Sheet:\n• Apply foundation and powder matching skintone\n• Lig
- ht skin tone eye shadow over entire eye\n• Dark brown eye shadow over 
- crease\n• Medium brown eye shadow blended over brown\n• Black fake e
- yelashes (note: apply mascara to own lashes before application of fake l
- ashes)\n• Apply eyeliner after lashes dry\n• Blush on the cheeks (be
-  sure to apply plenty so dancer doesn’t look washed out in the stage l
- ights)\n• Brown or tan on contour cheekbones\, hairline\n• Use a bro
- w pencil (or eyeshadow) to darken the eyebrows\n• Red or Dark Red Lips
- tick\nDancers of Color may wear flesh tone tights and flesh tone ballet 
- shoes.\nCostume Care Guidelines:\n• Handle costume pieces with care wh
- ile changing to prevent damage to delicate fabrics\n• Promptly notify 
- Ballet Arkansas in the event of costume damage at the point of discovery
- \, no matter how significant\n• Never throw costumes or accessories on
-  the floor\, or hang costumes by their elastic straps\n• Refrain from 
- sitting on the floor while in costume\n• Do not attempt to alter\, men
- d\, clean\, or launder any costume or accessory\n• Never apply stage m
- ake-up while in costume and shall take great care to refrain from smudgi
- ng make-up on costume during its removal\n• Refrain from the use of sp
- ray perfume or cologne while in costume\n• Never wear any garment not 
- assigned to cast member\n• Do not handle or consume food or beverage w
- hile in costume\, with the exception of water\n• Do not remove costume
- s from their assigned dressing rooms or from the theater\n• Remove all
-  bobby pins used to secure head pieces and wigs following their use\n•
-  Return all headpieces to their assigned bags\n• Comply fully with any
-  and all updates to Ballet Arkansas’ wardrobe policies\n• Do not pac
- k markers\, paints\, colored drinks or anything that may damage or stain
-  costumes.
+  Tights\, Skin tone leotard\; Shoes: Pink Pointe Shoes w/ ribbons & elas
+ tics (clean\, quiet\, unpancacked)\; Makeup: Full Stage Makeup\; Hair: F
+ rench Twist\; Accessories (BA provides): Headpiece\nFull Stage Makeup In
+ struction Sheet:\n• Apply foundation and powder matching skintone\n•
+  Light skin tone eye shadow over entire eye\n• Dark brown eye shadow o
+ ver crease\n• Medium brown eye shadow blended over brown\n• Black fa
+ ke eyelashes (note: apply mascara to own lashes before application of fa
+ ke lashes)\n• Apply eyeliner after lashes dry\n• Blush on the cheeks
+  (be sure to apply plenty so dancer doesn’t look washed out in the sta
+ ge lights)\n• Brown or tan on contour cheekbones\, hairline\n• Use a
+  brow pencil (or eyeshadow) to darken the eyebrows\n• Red or Dark Red 
+ Lipstick\nDancers of Color may wear flesh tone tights and flesh tone bal
+ let shoes.\nCostume Care Guidelines:\n• Handle costume pieces with car
+ e while changing to prevent damage to delicate fabrics\n• Promptly not
+ ify Ballet Arkansas in the event of costume damage at the point of disco
+ very\, no matter how significant\n• Never throw costumes or accessorie
+ s on the floor\, or hang costumes by their elastic straps\n• Refrain f
+ rom sitting on the floor while in costume\n• Do not attempt to alter\,
+  mend\, clean\, or launder any costume or accessory\n• Never apply sta
+ ge make-up while in costume and shall take great care to refrain from sm
+ udging make-up on costume during its removal\n• Refrain from the use o
+ f spray perfume or cologne while in costume\n• Never wear any garment 
+ not assigned to cast member\n• Do not handle or consume food or bevera
+ ge while in costume\, with the exception of water\n• Do not remove cos
+ tumes from their assigned dressing rooms or from the theater\n• Remove
+  all bobby pins used to secure head pieces and wigs following their use\
+ n• Return all headpieces to their assigned bags\n• Comply fully with
+  any and all updates to Ballet Arkansas’ wardrobe policies\n• Do not
+  pack markers\, paints\, colored drinks or anything that may damage or s
+ tain costumes.
 BEGIN:VALARM
 TRIGGER:-PT1H
 ACTION:DISPLAY
@@ -521,8 +520,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b6018360a286d436@nutcracker2026
-DTSTAMP:20261124T100719Z
-SEQUENCE:2026112410
+DTSTAMP:20261202T030745Z
+SEQUENCE:2026120203
 DTSTART;TZID=America/Chicago:20261212T184500
 DTEND;TZID=America/Chicago:20261212T201500
 SUMMARY:Nutcracker: Cast B @ 7:30PM – ACT I Battle/Snow Cast B (Mandato
@@ -539,36 +538,36 @@ DESCRIPTION:*** THIS DAY ***\nCALL TIME 6:45 PM — be checked in and bac
   portal are the official source. Master: https://docs.google.com/spreads
  heets/d/1xWFCPfY5m0aK9d5dnxvALNre-6-N7Cl0kkw24rvm6cE/\n\n*** COSTUME / H
  AIR / MAKEUP — Snow ***\nSnow — Costume (you provide): Pink Seamless
-  Tights\, Pink Bloomers\; Shoes: Pink Pointe Shoes w/ ribbons & elastics
-  (clean\, quiet\, unpancacked)\; Makeup: Full Stage Makeup\; Hair: Frenc
- h Twist\; Accessories (BA provides): Headpiece\nFull Stage Makeup Instru
- ction Sheet:\n• Apply foundation and powder matching skintone\n• Lig
- ht skin tone eye shadow over entire eye\n• Dark brown eye shadow over 
- crease\n• Medium brown eye shadow blended over brown\n• Black fake e
- yelashes (note: apply mascara to own lashes before application of fake l
- ashes)\n• Apply eyeliner after lashes dry\n• Blush on the cheeks (be
-  sure to apply plenty so dancer doesn’t look washed out in the stage l
- ights)\n• Brown or tan on contour cheekbones\, hairline\n• Use a bro
- w pencil (or eyeshadow) to darken the eyebrows\n• Red or Dark Red Lips
- tick\nDancers of Color may wear flesh tone tights and flesh tone ballet 
- shoes.\nCostume Care Guidelines:\n• Handle costume pieces with care wh
- ile changing to prevent damage to delicate fabrics\n• Promptly notify 
- Ballet Arkansas in the event of costume damage at the point of discovery
- \, no matter how significant\n• Never throw costumes or accessories on
-  the floor\, or hang costumes by their elastic straps\n• Refrain from 
- sitting on the floor while in costume\n• Do not attempt to alter\, men
- d\, clean\, or launder any costume or accessory\n• Never apply stage m
- ake-up while in costume and shall take great care to refrain from smudgi
- ng make-up on costume during its removal\n• Refrain from the use of sp
- ray perfume or cologne while in costume\n• Never wear any garment not 
- assigned to cast member\n• Do not handle or consume food or beverage w
- hile in costume\, with the exception of water\n• Do not remove costume
- s from their assigned dressing rooms or from the theater\n• Remove all
-  bobby pins used to secure head pieces and wigs following their use\n•
-  Return all headpieces to their assigned bags\n• Comply fully with any
-  and all updates to Ballet Arkansas’ wardrobe policies\n• Do not pac
- k markers\, paints\, colored drinks or anything that may damage or stain
-  costumes.
+  Tights\, Skin tone leotard\; Shoes: Pink Pointe Shoes w/ ribbons & elas
+ tics (clean\, quiet\, unpancacked)\; Makeup: Full Stage Makeup\; Hair: F
+ rench Twist\; Accessories (BA provides): Headpiece\nFull Stage Makeup In
+ struction Sheet:\n• Apply foundation and powder matching skintone\n•
+  Light skin tone eye shadow over entire eye\n• Dark brown eye shadow o
+ ver crease\n• Medium brown eye shadow blended over brown\n• Black fa
+ ke eyelashes (note: apply mascara to own lashes before application of fa
+ ke lashes)\n• Apply eyeliner after lashes dry\n• Blush on the cheeks
+  (be sure to apply plenty so dancer doesn’t look washed out in the sta
+ ge lights)\n• Brown or tan on contour cheekbones\, hairline\n• Use a
+  brow pencil (or eyeshadow) to darken the eyebrows\n• Red or Dark Red 
+ Lipstick\nDancers of Color may wear flesh tone tights and flesh tone bal
+ let shoes.\nCostume Care Guidelines:\n• Handle costume pieces with car
+ e while changing to prevent damage to delicate fabrics\n• Promptly not
+ ify Ballet Arkansas in the event of costume damage at the point of disco
+ very\, no matter how significant\n• Never throw costumes or accessorie
+ s on the floor\, or hang costumes by their elastic straps\n• Refrain f
+ rom sitting on the floor while in costume\n• Do not attempt to alter\,
+  mend\, clean\, or launder any costume or accessory\n• Never apply sta
+ ge make-up while in costume and shall take great care to refrain from sm
+ udging make-up on costume during its removal\n• Refrain from the use o
+ f spray perfume or cologne while in costume\n• Never wear any garment 
+ not assigned to cast member\n• Do not handle or consume food or bevera
+ ge while in costume\, with the exception of water\n• Do not remove cos
+ tumes from their assigned dressing rooms or from the theater\n• Remove
+  all bobby pins used to secure head pieces and wigs following their use\
+ n• Return all headpieces to their assigned bags\n• Comply fully with
+  any and all updates to Ballet Arkansas’ wardrobe policies\n• Do not
+  pack markers\, paints\, colored drinks or anything that may damage or s
+ tain costumes.
 BEGIN:VALARM
 TRIGGER:-PT1H
 ACTION:DISPLAY

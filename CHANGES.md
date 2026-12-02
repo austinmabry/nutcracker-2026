@@ -213,3 +213,6 @@ Each sync that changes the schedule appends a dated entry here.
 - ADDED: 2026-12-05 13:00–14:15 | Party Cast B w/Company AT BALLET ARKANSAS | B | Ballet Arkansas – Studio 2
 - ADDED: 2026-12-05 14:00–15:00 | Tea/Hot Chocolate AT SHUFFLES | All | S&B II – Studio 2
 - ADDED: 2026-12-05 14:15–15:30 | Battle Cast B w/Company AT BALLET ARKANSAS | B | Ballet Arkansas – Studio 2
+
+## Dec 1, 2026 9:07 PM
+- ADDED: 2026-12-05 15:30–16:00 | Clara and Prince AT BALLET ARKANSAS | All | Ballet Arkansas – Studio 2
