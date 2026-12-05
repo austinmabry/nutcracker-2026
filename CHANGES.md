@@ -216,3 +216,17 @@ Each sync that changes the schedule appends a dated entry here.
 
 ## Dec 1, 2026 9:07 PM
 - ADDED: 2026-12-05 15:30–16:00 | Clara and Prince AT BALLET ARKANSAS | All | Ballet Arkansas – Studio 2
+
+## Dec 5, 2026 2:05 AM
+- REMOVED: 2026-12-05 13:00–14:00 | All Angels | All | S&B II – Studio 1
+- REMOVED: 2026-12-05 13:00–14:00 | Candy Cane | All | S&B II – Studio 2
+- REMOVED: 2026-12-05 14:00–15:00 | Bon Bons | All | S&B II – Studio 1
+- REMOVED: 2026-12-05 14:00–15:00 | Snow | All | Ballet Arkansas – Studio 1
+- REMOVED: 2026-12-05 15:00–16:00 | Coffee | All | S&B II – Studio 1
+- REMOVED: 2026-12-05 15:00–16:00 | Flowers | All | Ballet Arkansas – Studio 1
+- ADDED: 2026-12-05 13:00–14:00 | All Angels AT SHUFFLES | All | S&B II – Studio 1
+- ADDED: 2026-12-05 13:00–14:00 | Candy Cane AT SHUFFLES | All | S&B II – Studio 2
+- ADDED: 2026-12-05 14:00–15:00 | Bon Bons AT SHUFFLES | All | S&B II – Studio 1
+- ADDED: 2026-12-05 14:00–15:00 | Snow AT BALLET ARKANSAS | All | Ballet Arkansas – Studio 1
+- ADDED: 2026-12-05 15:00–16:00 | Coffee AT SHUFFLES | All | S&B II – Studio 1
+- ADDED: 2026-12-05 15:00–16:00 | Flowers AT BALLET ARKANSAS | All | Ballet Arkansas – Studio 1
