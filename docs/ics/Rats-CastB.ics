@@ -26,8 +26,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e0b343261f44eb6c@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20260912T150000
 DTEND;TZID=America/Chicago:20260912T160000
 SUMMARY:Nutcracker: Rats (1st rehearsal – MANDATORY)
@@ -47,8 +47,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1f6e71ec92a8b1c9@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20260913T133000
 DTEND;TZID=America/Chicago:20260913T135000
 SUMMARY:Nutcracker: Rat (Costume fitting – MANDATORY)
@@ -68,8 +68,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a8c7f483660cea6b@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20260919T140000
 DTEND;TZID=America/Chicago:20260919T150000
 SUMMARY:Nutcracker: Mice/Rats Cast B (1st rehearsal – MANDATORY)
@@ -89,8 +89,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2b323562dccb3c03@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20260919T150000
 DTEND;TZID=America/Chicago:20260919T160000
 SUMMARY:Nutcracker: Rats/Lieutenants
@@ -110,8 +110,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:32388389c5622d6c@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20260926T150000
 DTEND;TZID=America/Chicago:20260926T160000
 SUMMARY:Nutcracker: Rats
@@ -131,8 +131,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8fad1887beec8d9b@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261002T163000
 DTEND;TZID=America/Chicago:20261002T183000
 SUMMARY:Nutcracker: Fittings\, As Called (Costume fitting – as called)
@@ -153,8 +153,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a9f0caa87759d984@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261003T140000
 DTEND;TZID=America/Chicago:20261003T150000
 SUMMARY:Nutcracker: Mice/Rats Cast B
@@ -174,8 +174,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:865d5747586598dc@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261003T150000
 DTEND;TZID=America/Chicago:20261003T160000
 SUMMARY:Nutcracker: Rats
@@ -195,8 +195,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:28cff1462a61ff50@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261010T150000
 DTEND;TZID=America/Chicago:20261010T160000
 SUMMARY:Nutcracker: Rats/Lieutenants/Clara
@@ -216,8 +216,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c68c6667d020dade@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261017T140000
 DTEND;TZID=America/Chicago:20261017T150000
 SUMMARY:Nutcracker: Mice/Rats Cast B
@@ -237,8 +237,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:75b266758bfa9141@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261017T150000
 DTEND;TZID=America/Chicago:20261017T160000
 SUMMARY:Nutcracker: Rats/Lieutenants/Clara
@@ -258,8 +258,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2070965aa680a99c@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261031T130000
 DTEND;TZID=America/Chicago:20261031T134500
 SUMMARY:Nutcracker: Mice/Rats Cast B
@@ -279,8 +279,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e8d8732c8b19307c@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261031T150000
 DTEND;TZID=America/Chicago:20261031T160000
 SUMMARY:Nutcracker: Rats/Lieutenants/Clara
@@ -300,8 +300,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dcebe0ec7939bee9@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261107T130000
 DTEND;TZID=America/Chicago:20261107T134500
 SUMMARY:Nutcracker: Mice/Rats Cast B
@@ -321,8 +321,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:06ad84fdee024839@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261107T150000
 DTEND;TZID=America/Chicago:20261107T160000
 SUMMARY:Nutcracker: Rats/Lieutenants/Clara
@@ -342,8 +342,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2b5f9efa850c8fdf@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261114T143000
 DTEND;TZID=America/Chicago:20261114T160000
 SUMMARY:Nutcracker: All Battle Cast B (Soldiers/Mice/Rats) + Clara
@@ -363,8 +363,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7a22177f6fdd303c@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261121T143000
 DTEND;TZID=America/Chicago:20261121T160000
 SUMMARY:Nutcracker: All Battle Cast B (Soldiers/Mice/Rats) + Clara
@@ -384,8 +384,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20e05a893014327c@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261205T141500
 DTEND;TZID=America/Chicago:20261205T153000
 SUMMARY:Nutcracker: Battle Cast B w/Company AT BALLET ARKANSAS (Mandatory
@@ -406,8 +406,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7b7e4d2c8289d9a0@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261208T173000
 DTEND;TZID=America/Chicago:20261208T193000
 SUMMARY:Nutcracker: Spacing Rehearsal Both Casts – Battle Scene (Mandat
@@ -430,52 +430,52 @@ DESCRIPTION:Nutcracker in 1 hour
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:d99f3bb9c3187444@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+UID:b897e1d113a0e255@nutcracker2026
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261210T180000
 DTEND;TZID=America/Chicago:20261210T194500
-SUMMARY:Nutcracker: Cast B Dress Rehearsal – ACT I Cast B (Mandatory 
- – Production Week)
+SUMMARY:Nutcracker: Cast B Dress Rehearsal (In Performance Costumes\, Hai
+ r and Makeup) WITH ASO – ACT I Cast B (Mandatory – Production Week)
 LOCATION:Robinson Center
 DESCRIPTION:*** THIS DAY ***\nCALL TIME 6:00 PM — be checked in and bac
  kstage by then. ARRIVE BY 5:45 PM.\nOn stage: 7:00 PM–7:45 PM.\nACT I 
- Dress Run\; In Performance Costumes\, Hair and Makeup.\nMANDATORY — pr
- oduction week.\n\n*** STANDING RULES ***\nBA: Call Time is the time danc
- ers should be check-in and backstage - Arrive 15 minutes before Call Tim
- e.\nBA: Mandatory Rehearsals (1st Rehearsal\, Rehearsals after Thanksgiv
- ing and Production Week Rehearsals and Performances).\nAll Casts are cal
- led unless a cast is named.\nSUBJECT TO CHANGE — the BA master schedul
- e\, the weekly BA emails and the BA portal are the official source. Mast
- er: https://docs.google.com/spreadsheets/d/1xWFCPfY5m0aK9d5dnxvALNre-6-N
- 7Cl0kkw24rvm6cE/\n\n*** COSTUME / HAIR / MAKEUP — Rats ***\nRats — C
- ostume (you provide): Male: Black tights\, black fitted t-shirt Female: 
- Black Seamless Tights\, Black or Flesh tone Camisole Leotard\; Shoes: Bl
- ack Ballet Shoes\; Makeup: Light Stage Makeup\; Hair: Male: Hair out of 
- the eyes Female: High Bun\, No Part\; Accessories (BA provides): Gloves\
- nLight Stage Makeup Instruction Sheet:\n• Powder matching skintone\n
- • Light brown eye shadow applied to the crease with an eye shadow brus
- h\n• Dark Brown/Black eyeliner and black mascara. No fake lashes.\n•
-  Blush on the cheeks (be sure to apply plenty so dancer doesn’t look w
- ashed out in the stage lights)\n• Red or Dark Red lipstick\nDancers of
-  Color may wear flesh tone tights and flesh tone ballet shoes.\nCostume 
- Care Guidelines:\n• Handle costume pieces with care while changing to 
- prevent damage to delicate fabrics\n• Promptly notify Ballet Arkansas 
- in the event of costume damage at the point of discovery\, no matter how
-  significant\n• Never throw costumes or accessories on the floor\, or 
- hang costumes by their elastic straps\n• Refrain from sitting on the f
- loor while in costume\n• Do not attempt to alter\, mend\, clean\, or l
- aunder any costume or accessory\n• Never apply stage make-up while in 
- costume and shall take great care to refrain from smudging make-up on co
- stume during its removal\n• Refrain from the use of spray perfume or c
- ologne while in costume\n• Never wear any garment not assigned to cast
-  member\n• Do not handle or consume food or beverage while in costume\
- , with the exception of water\n• Do not remove costumes from their ass
- igned dressing rooms or from the theater\n• Remove all bobby pins used
-  to secure head pieces and wigs following their use\n• Return all head
- pieces to their assigned bags\n• Comply fully with any and all updates
-  to Ballet Arkansas’ wardrobe policies\n• Do not pack markers\, pain
- ts\, colored drinks or anything that may damage or stain costumes.
+ Dress Run.\nMANDATORY — production week.\n\n*** STANDING RULES ***\nBA
+ : Call Time is the time dancers should be check-in and backstage - Arriv
+ e 15 minutes before Call Time.\nBA: Mandatory Rehearsals (1st Rehearsal\
+ , Rehearsals after Thanksgiving and Production Week Rehearsals and Perfo
+ rmances).\nAll Casts are called unless a cast is named.\nSUBJECT TO CHAN
+ GE — the BA master schedule\, the weekly BA emails and the BA portal a
+ re the official source. Master: https://docs.google.com/spreadsheets/d/1
+ xWFCPfY5m0aK9d5dnxvALNre-6-N7Cl0kkw24rvm6cE/\n\n*** COSTUME / HAIR / MAK
+ EUP — Rats ***\nRats — Costume (you provide): Male: Black tights\, b
+ lack fitted t-shirt Female: Black Seamless Tights\, Black or Flesh tone 
+ Camisole Leotard\; Shoes: Black Ballet Shoes\; Makeup: Light Stage Makeu
+ p\; Hair: Male: Hair out of the eyes Female: High Bun\, No Part\; Access
+ ories (BA provides): Gloves\nLight Stage Makeup Instruction Sheet:\n• 
+ Powder matching skintone\n• Light brown eye shadow applied to the crea
+ se with an eye shadow brush\n• Dark Brown/Black eyeliner and black mas
+ cara. No fake lashes.\n• Blush on the cheeks (be sure to apply plenty 
+ so dancer doesn’t look washed out in the stage lights)\n• Red or Dar
+ k Red lipstick\nDancers of Color may wear flesh tone tights and flesh to
+ ne ballet shoes.\nCostume Care Guidelines:\n• Handle costume pieces wi
+ th care while changing to prevent damage to delicate fabrics\n• Prompt
+ ly notify Ballet Arkansas in the event of costume damage at the point of
+  discovery\, no matter how significant\n• Never throw costumes or acce
+ ssories on the floor\, or hang costumes by their elastic straps\n• Ref
+ rain from sitting on the floor while in costume\n• Do not attempt to a
+ lter\, mend\, clean\, or launder any costume or accessory\n• Never app
+ ly stage make-up while in costume and shall take great care to refrain f
+ rom smudging make-up on costume during its removal\n• Refrain from the
+  use of spray perfume or cologne while in costume\n• Never wear any ga
+ rment not assigned to cast member\n• Do not handle or consume food or 
+ beverage while in costume\, with the exception of water\n• Do not remo
+ ve costumes from their assigned dressing rooms or from the theater\n• 
+ Remove all bobby pins used to secure head pieces and wigs following thei
+ r use\n• Return all headpieces to their assigned bags\n• Comply full
+ y with any and all updates to Ballet Arkansas’ wardrobe policies\n• 
+ Do not pack markers\, paints\, colored drinks or anything that may damag
+ e or stain costumes.
 BEGIN:VALARM
 TRIGGER:-PT1H
 ACTION:DISPLAY
@@ -484,8 +484,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e8131d128cc03561@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261211T093000
 DTEND;TZID=America/Chicago:20261211T110000
 SUMMARY:Nutcracker: Cast B School Show @ 10:30 AM – ACT I Cast B (Party
@@ -538,8 +538,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0124d86c4d15ec3d@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261212T134500
 DTEND;TZID=America/Chicago:20261212T151500
 SUMMARY:Nutcracker: Cast B @ 2:30 PM – ACT I Battle/Snow Cast B (Mandat
@@ -591,8 +591,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8b31492bb79e0573@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261212T184500
 DTEND;TZID=America/Chicago:20261212T201500
 SUMMARY:Nutcracker: Cast B @ 7:30PM – ACT I Battle/Snow Cast B (Mandato

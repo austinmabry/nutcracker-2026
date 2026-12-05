@@ -26,8 +26,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:448147316cf965ba@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20260913T130000
 DTEND;TZID=America/Chicago:20260913T140000
 SUMMARY:Nutcracker: Archangels (1st rehearsal – MANDATORY)
@@ -47,8 +47,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d441a6bd85b7e9a2@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20260919T140000
 DTEND;TZID=America/Chicago:20260919T142000
 SUMMARY:Nutcracker: Archangel (Costume fitting – MANDATORY)
@@ -68,8 +68,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:66490bfba420e2ba@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20260920T130000
 DTEND;TZID=America/Chicago:20260920T140000
 SUMMARY:Nutcracker: Archangels
@@ -89,8 +89,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a8446ece09673910@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20260927T130000
 DTEND;TZID=America/Chicago:20260927T140000
 SUMMARY:Nutcracker: Archangels
@@ -110,8 +110,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1c9341eb7e384659@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261002T163000
 DTEND;TZID=America/Chicago:20261002T183000
 SUMMARY:Nutcracker: Fittings\, As Called (Costume fitting – as called)
@@ -132,8 +132,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fafb8f0041a1203e@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261004T130000
 DTEND;TZID=America/Chicago:20261004T140000
 SUMMARY:Nutcracker: Archangels
@@ -153,8 +153,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3fdff29fd8bb28a5@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261011T130000
 DTEND;TZID=America/Chicago:20261011T140000
 SUMMARY:Nutcracker: Archangels
@@ -174,8 +174,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:afc58e8978d6d3a2@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261018T130000
 DTEND;TZID=America/Chicago:20261018T140000
 SUMMARY:Nutcracker: Archangels
@@ -195,8 +195,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8693f721260b02a8@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261101T130000
 DTEND;TZID=America/Chicago:20261101T140000
 SUMMARY:Nutcracker: Cherubs/Seraphs Cast A & All Archangels
@@ -216,8 +216,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f0b8a4c835691f7c@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261115T130000
 DTEND;TZID=America/Chicago:20261115T140000
 SUMMARY:Nutcracker: Cherubs/Seraphs Cast A & All Archangels
@@ -237,8 +237,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:48696a0b1e297e12@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261205T130000
 DTEND;TZID=America/Chicago:20261205T140000
 SUMMARY:Nutcracker: All Angels AT SHUFFLES (Mandatory – w/ Company)
@@ -258,8 +258,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bef2bc4fe0a5b9db@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261207T154500
 DTEND;TZID=America/Chicago:20261207T170000
 SUMMARY:Nutcracker: Spacing Rehearsal Both Casts – Angels (Mandatory 
@@ -282,28 +282,81 @@ DESCRIPTION:Nutcracker in 1 hour
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:55c233c925d0aae6@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+UID:f9e3fa3aa67f5e03@nutcracker2026
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261209T193000
 DTEND;TZID=America/Chicago:20261209T205000
-SUMMARY:Nutcracker: Cast A Dress Rehearsal – ACT II Cast A (Mandatory 
- – Production Week)
+SUMMARY:Nutcracker: Cast A Dress Rehearsal (In Performance Costumes\, Hai
+ r and Makeup) WITH ASO – ACT II Cast A (Mandatory – Production Week)
 LOCATION:Robinson Center
 DESCRIPTION:*** THIS DAY ***\nCALL TIME 7:30 PM — be checked in and bac
  kstage by then. ARRIVE BY 7:15 PM.\nOn stage: 8:10 PM–8:50 PM.\nACT II
-  Dress Run\; In Performance Costumes\, Hair and Makeup.\nMANDATORY — p
- roduction week.\n\n*** STANDING RULES ***\nBA: Call Time is the time dan
- cers should be check-in and backstage - Arrive 15 minutes before Call Ti
- me.\nBA: Mandatory Rehearsals (1st Rehearsal\, Rehearsals after Thanksgi
- ving and Production Week Rehearsals and Performances).\nAll Casts are ca
- lled unless a cast is named.\nSUBJECT TO CHANGE — the BA master schedu
- le\, the weekly BA emails and the BA portal are the official source. Mas
- ter: https://docs.google.com/spreadsheets/d/1xWFCPfY5m0aK9d5dnxvALNre-6-
- N7Cl0kkw24rvm6cE/\n\n*** COSTUME / HAIR / MAKEUP — Archangels ***\nAng
- els - Archangels — Costume (you provide): Pink Seamless Tights\, Flesh
- -tone camisole leotard\; Shoes: Pink Ballet Shoes\; Makeup: Full Stage M
- akeup\; Hair: High Bun\, No Part\nFull Stage Makeup Instruction Sheet:\n
+  Dress Rehearsal.\nMANDATORY — production week.\n\n*** STANDING RULES 
+ ***\nBA: Call Time is the time dancers should be check-in and backstage 
+ - Arrive 15 minutes before Call Time.\nBA: Mandatory Rehearsals (1st Reh
+ earsal\, Rehearsals after Thanksgiving and Production Week Rehearsals an
+ d Performances).\nAll Casts are called unless a cast is named.\nSUBJECT 
+ TO CHANGE — the BA master schedule\, the weekly BA emails and the BA p
+ ortal are the official source. Master: https://docs.google.com/spreadshe
+ ets/d/1xWFCPfY5m0aK9d5dnxvALNre-6-N7Cl0kkw24rvm6cE/\n\n*** COSTUME / HAI
+ R / MAKEUP — Archangels ***\nAngels - Archangels — Costume (you prov
+ ide): Pink Seamless Tights\, Flesh-tone camisole leotard\; Shoes: Pink B
+ allet Shoes\; Makeup: Full Stage Makeup\; Hair: High Bun\, No Part\nFull
+  Stage Makeup Instruction Sheet:\n• Apply foundation and powder matchi
+ ng skintone\n• Light skin tone eye shadow over entire eye\n• Dark br
+ own eye shadow over crease\n• Medium brown eye shadow blended over bro
+ wn\n• Black fake eyelashes (note: apply mascara to own lashes before a
+ pplication of fake lashes)\n• Apply eyeliner after lashes dry\n• Blu
+ sh on the cheeks (be sure to apply plenty so dancer doesn’t look washe
+ d out in the stage lights)\n• Brown or tan on contour cheekbones\, hai
+ rline\n• Use a brow pencil (or eyeshadow) to darken the eyebrows\n• 
+ Red or Dark Red Lipstick\nDancers of Color may wear flesh tone tights an
+ d flesh tone ballet shoes.\nCostume Care Guidelines:\n• Handle costume
+  pieces with care while changing to prevent damage to delicate fabrics\n
+ • Promptly notify Ballet Arkansas in the event of costume damage at th
+ e point of discovery\, no matter how significant\n• Never throw costum
+ es or accessories on the floor\, or hang costumes by their elastic strap
+ s\n• Refrain from sitting on the floor while in costume\n• Do not at
+ tempt to alter\, mend\, clean\, or launder any costume or accessory\n•
+  Never apply stage make-up while in costume and shall take great care to
+  refrain from smudging make-up on costume during its removal\n• Refrai
+ n from the use of spray perfume or cologne while in costume\n• Never w
+ ear any garment not assigned to cast member\n• Do not handle or consum
+ e food or beverage while in costume\, with the exception of water\n• D
+ o not remove costumes from their assigned dressing rooms or from the the
+ ater\n• Remove all bobby pins used to secure head pieces and wigs foll
+ owing their use\n• Return all headpieces to their assigned bags\n• C
+ omply fully with any and all updates to Ballet Arkansas’ wardrobe poli
+ cies\n• Do not pack markers\, paints\, colored drinks or anything that
+  may damage or stain costumes.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Nutcracker in 1 hour
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:766a9578bf1f77bf@nutcracker2026
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
+DTSTART;TZID=America/Chicago:20261209T210000
+DTEND;TZID=America/Chicago:20261209T213000
+SUMMARY:Nutcracker: Cast A Dress Rehearsal (In Performance Costumes\, Hai
+ r and Makeup) WITH ASO – ACT II Notes (Mandatory – Production Week)
+LOCATION:Robinson Center
+DESCRIPTION:*** THIS DAY ***\nTime: 9:00 PM–9:30 PM.\nMANDATORY — pro
+ duction week.\n\n*** STANDING RULES ***\nBA: Call Time is the time dance
+ rs should be check-in and backstage - Arrive 15 minutes before Call Time
+ .\nBA: Mandatory Rehearsals (1st Rehearsal\, Rehearsals after Thanksgivi
+ ng and Production Week Rehearsals and Performances).\nAll Casts are call
+ ed unless a cast is named.\nSUBJECT TO CHANGE — the BA master schedule
+ \, the weekly BA emails and the BA portal are the official source. Maste
+ r: https://docs.google.com/spreadsheets/d/1xWFCPfY5m0aK9d5dnxvALNre-6-N7
+ Cl0kkw24rvm6cE/\n\n*** COSTUME / HAIR / MAKEUP — Archangels ***\nAngel
+ s - Archangels — Costume (you provide): Pink Seamless Tights\, Flesh-t
+ one camisole leotard\; Shoes: Pink Ballet Shoes\; Makeup: Full Stage Mak
+ eup\; Hair: High Bun\, No Part\nFull Stage Makeup Instruction Sheet:\n
  • Apply foundation and powder matching skintone\n• Light skin tone e
  ye shadow over entire eye\n• Dark brown eye shadow over crease\n• Me
  dium brown eye shadow blended over brown\n• Black fake eyelashes (note
@@ -337,63 +390,9 @@ DESCRIPTION:Nutcracker in 1 hour
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:3f5c94d9bb8bf7f2@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
-DTSTART;TZID=America/Chicago:20261209T210000
-DTEND;TZID=America/Chicago:20261209T213000
-SUMMARY:Nutcracker: Cast A Dress Rehearsal – ACT II Notes (Mandatory 
- – Production Week)
-LOCATION:Robinson Center
-DESCRIPTION:*** THIS DAY ***\nTime: 9:00 PM–9:30 PM.\nIn Performance Co
- stumes\, Hair and Makeup.\nMANDATORY — production week.\n\n*** STANDIN
- G RULES ***\nBA: Call Time is the time dancers should be check-in and ba
- ckstage - Arrive 15 minutes before Call Time.\nBA: Mandatory Rehearsals 
- (1st Rehearsal\, Rehearsals after Thanksgiving and Production Week Rehea
- rsals and Performances).\nAll Casts are called unless a cast is named.\n
- SUBJECT TO CHANGE — the BA master schedule\, the weekly BA emails and 
- the BA portal are the official source. Master: https://docs.google.com/s
- preadsheets/d/1xWFCPfY5m0aK9d5dnxvALNre-6-N7Cl0kkw24rvm6cE/\n\n*** COSTU
- ME / HAIR / MAKEUP — Archangels ***\nAngels - Archangels — Costume (
- you provide): Pink Seamless Tights\, Flesh-tone camisole leotard\; Shoes
- : Pink Ballet Shoes\; Makeup: Full Stage Makeup\; Hair: High Bun\, No Pa
- rt\nFull Stage Makeup Instruction Sheet:\n• Apply foundation and powde
- r matching skintone\n• Light skin tone eye shadow over entire eye\n•
-  Dark brown eye shadow over crease\n• Medium brown eye shadow blended 
- over brown\n• Black fake eyelashes (note: apply mascara to own lashes 
- before application of fake lashes)\n• Apply eyeliner after lashes dry\
- n• Blush on the cheeks (be sure to apply plenty so dancer doesn’t lo
- ok washed out in the stage lights)\n• Brown or tan on contour cheekbon
- es\, hairline\n• Use a brow pencil (or eyeshadow) to darken the eyebro
- ws\n• Red or Dark Red Lipstick\nDancers of Color may wear flesh tone t
- ights and flesh tone ballet shoes.\nCostume Care Guidelines:\n• Handle
-  costume pieces with care while changing to prevent damage to delicate f
- abrics\n• Promptly notify Ballet Arkansas in the event of costume dama
- ge at the point of discovery\, no matter how significant\n• Never thro
- w costumes or accessories on the floor\, or hang costumes by their elast
- ic straps\n• Refrain from sitting on the floor while in costume\n• D
- o not attempt to alter\, mend\, clean\, or launder any costume or access
- ory\n• Never apply stage make-up while in costume and shall take great
-  care to refrain from smudging make-up on costume during its removal\n
- • Refrain from the use of spray perfume or cologne while in costume\n
- • Never wear any garment not assigned to cast member\n• Do not handl
- e or consume food or beverage while in costume\, with the exception of w
- ater\n• Do not remove costumes from their assigned dressing rooms or f
- rom the theater\n• Remove all bobby pins used to secure head pieces an
- d wigs following their use\n• Return all headpieces to their assigned 
- bags\n• Comply fully with any and all updates to Ballet Arkansas’ wa
- rdrobe policies\n• Do not pack markers\, paints\, colored drinks or an
- ything that may damage or stain costumes.
-BEGIN:VALARM
-TRIGGER:-PT1H
-ACTION:DISPLAY
-DESCRIPTION:Nutcracker in 1 hour
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:78068d731cdf222a@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261211T194500
 DTEND;TZID=America/Chicago:20261211T212000
 SUMMARY:Nutcracker: Cast A @ 7:30PM – ACT II Cast A (Mandatory – Prod
@@ -447,8 +446,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:748989ed0b1c65f5@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261213T144500
 DTEND;TZID=America/Chicago:20261213T162000
 SUMMARY:Nutcracker: Cast A @ 2:30 PM – ACT II Cast A (Mandatory – Pro

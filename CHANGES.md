@@ -230,3 +230,19 @@ Each sync that changes the schedule appends a dated entry here.
 - ADDED: 2026-12-05 14:00–15:00 | Snow AT BALLET ARKANSAS | All | Ballet Arkansas – Studio 1
 - ADDED: 2026-12-05 15:00–16:00 | Coffee AT SHUFFLES | All | S&B II – Studio 1
 - ADDED: 2026-12-05 15:00–16:00 | Flowers AT BALLET ARKANSAS | All | Ballet Arkansas – Studio 1
+
+## Dec 5, 2026 2:42 PM
+- REMOVED: 2026-12-09 18:00–19:45 | Cast A Dress Rehearsal – ACT I Cast A | A | Robinson Center
+- REMOVED: 2026-12-09 19:30–20:50 | Cast A Dress Rehearsal – ACT II Cast A | A | Robinson Center
+- REMOVED: 2026-12-09 21:00–21:30 | Cast A Dress Rehearsal – ACT II Notes | A | Robinson Center
+- REMOVED: 2026-12-10 18:00–19:45 | Cast B Dress Rehearsal – ACT I Cast B | B | Robinson Center
+- REMOVED: 2026-12-10 19:30–20:50 | Cast B Dress Rehearsal – ACT II Cast B | B | Robinson Center
+- REMOVED: 2026-12-10 21:00–21:30 | Cast B Dress Rehearsal – ACT II Notes | B | Robinson Center
+- ADDED: 2026-12-09 18:00–19:45 | Cast A Dress Rehearsal (In Performance Costumes, Hair and Makeup) WITH ASO – ACT I Cast A | A | Robinson Center
+- ADDED: 2026-12-09 19:30–20:50 | Cast A Dress Rehearsal (In Performance Costumes, Hair and Makeup) WITH ASO – ACT II Cast A | A | Robinson Center
+- ADDED: 2026-12-09 19:45–20:00 | Cast A Dress Rehearsal (In Performance Costumes, Hair and Makeup) WITH ASO – ACT 1 Notes | A | Robinson Center
+- ADDED: 2026-12-09 21:00–21:30 | Cast A Dress Rehearsal (In Performance Costumes, Hair and Makeup) WITH ASO – ACT II Notes | A | Robinson Center
+- ADDED: 2026-12-10 18:00–19:45 | Cast B Dress Rehearsal (In Performance Costumes, Hair and Makeup) WITH ASO – ACT I Cast B | B | Robinson Center
+- ADDED: 2026-12-10 19:30–20:50 | Cast B Dress Rehearsal (In Performance Costumes, Hair and Makeup) WITH ASO – ACT II Cast B | B | Robinson Center
+- ADDED: 2026-12-10 19:45–20:00 | Cast B Dress Rehearsal (In Performance Costumes, Hair and Makeup) WITH ASO – ACT 1 Notes | B | Robinson Center
+- ADDED: 2026-12-10 21:00–21:30 | Cast B Dress Rehearsal (In Performance Costumes, Hair and Makeup) WITH ASO – ACT II Notes | B | Robinson Center

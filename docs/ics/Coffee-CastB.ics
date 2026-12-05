@@ -26,8 +26,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:75167e770be883ba@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20260912T153000
 DTEND;TZID=America/Chicago:20260912T160000
 SUMMARY:Nutcracker: Coffee (Costume fitting – MANDATORY)
@@ -47,8 +47,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cad6007ec0781802@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20260913T150000
 DTEND;TZID=America/Chicago:20260913T160000
 SUMMARY:Nutcracker: Coffee (1st rehearsal – MANDATORY)
@@ -68,8 +68,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0bb038ce54fe518f@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20260920T150000
 DTEND;TZID=America/Chicago:20260920T160000
 SUMMARY:Nutcracker: Coffee
@@ -89,8 +89,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d2627ef01d0dab4f@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20260927T150000
 DTEND;TZID=America/Chicago:20260927T160000
 SUMMARY:Nutcracker: Coffee
@@ -110,8 +110,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b55058cea84d5bf6@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261002T163000
 DTEND;TZID=America/Chicago:20261002T183000
 SUMMARY:Nutcracker: Fittings\, As Called (Costume fitting – as called)
@@ -132,8 +132,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:942adb99d656f19a@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261004T150000
 DTEND;TZID=America/Chicago:20261004T160000
 SUMMARY:Nutcracker: Coffee
@@ -153,8 +153,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e789dbb5168d6332@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261011T150000
 DTEND;TZID=America/Chicago:20261011T160000
 SUMMARY:Nutcracker: Coffee
@@ -174,8 +174,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4ee26a1ea66e4983@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261018T150000
 DTEND;TZID=America/Chicago:20261018T160000
 SUMMARY:Nutcracker: Coffee
@@ -195,8 +195,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d87d1588542370d1@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261101T150000
 DTEND;TZID=America/Chicago:20261101T160000
 SUMMARY:Nutcracker: Coffee
@@ -216,8 +216,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:26720596dd64a97b@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261108T150000
 DTEND;TZID=America/Chicago:20261108T160000
 SUMMARY:Nutcracker: Coffee
@@ -237,8 +237,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a75cbcbf81db5e52@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261115T150000
 DTEND;TZID=America/Chicago:20261115T160000
 SUMMARY:Nutcracker: Coffee
@@ -258,8 +258,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e46f6a054ab314a0@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261122T150000
 DTEND;TZID=America/Chicago:20261122T160000
 SUMMARY:Nutcracker: Coffee
@@ -279,8 +279,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:62d2e762bd69ead4@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261205T150000
 DTEND;TZID=America/Chicago:20261205T160000
 SUMMARY:Nutcracker: Coffee AT SHUFFLES (Mandatory – w/ Company)
@@ -300,8 +300,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:edda37ae7a78e64c@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261207T174500
 DTEND;TZID=America/Chicago:20261207T191500
 SUMMARY:Nutcracker: Spacing Rehearsal Both Casts – Coffee\, Tea\, Candy
@@ -324,55 +324,54 @@ DESCRIPTION:Nutcracker in 1 hour
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:3aa2fab226665028@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+UID:4bf001856e7688e0@nutcracker2026
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261210T193000
 DTEND;TZID=America/Chicago:20261210T205000
-SUMMARY:Nutcracker: Cast B Dress Rehearsal – ACT II Cast B (Mandatory 
- – Production Week)
+SUMMARY:Nutcracker: Cast B Dress Rehearsal (In Performance Costumes\, Hai
+ r and Makeup) WITH ASO – ACT II Cast B (Mandatory – Production Week)
 LOCATION:Robinson Center
 DESCRIPTION:*** THIS DAY ***\nCALL TIME 7:30 PM — be checked in and bac
  kstage by then. ARRIVE BY 7:15 PM.\nOn stage: 8:10 PM–8:50 PM.\nACT II
-  Dress Run\; In Performance Costumes\, Hair and Makeup.\nMANDATORY — p
- roduction week.\n\n*** STANDING RULES ***\nBA: Call Time is the time dan
- cers should be check-in and backstage - Arrive 15 minutes before Call Ti
- me.\nBA: Mandatory Rehearsals (1st Rehearsal\, Rehearsals after Thanksgi
- ving and Production Week Rehearsals and Performances).\nAll Casts are ca
- lled unless a cast is named.\nSUBJECT TO CHANGE — the BA master schedu
- le\, the weekly BA emails and the BA portal are the official source. Mas
- ter: https://docs.google.com/spreadsheets/d/1xWFCPfY5m0aK9d5dnxvALNre-6-
- N7Cl0kkw24rvm6cE/\n\n*** COSTUME / HAIR / MAKEUP — Coffee ***\nArabian
-  Coffee — Costume (you provide): Flesh-tone Camisole Leotard\, No tigh
- ts\; Shoes: Flesh-tone Ballet Shoes\; Makeup: Full Stage Makeup - Mascar
- a Only OK\; Hair: High Bun\, No Part\nFull Stage Makeup Instruction Shee
- t:\n• Apply foundation and powder matching skintone\n• Light skin to
- ne eye shadow over entire eye\n• Dark brown eye shadow over crease\n
- • Medium brown eye shadow blended over brown\n• Black fake eyelashes
-  (note: apply mascara to own lashes before application of fake lashes)\n
- • Apply eyeliner after lashes dry\n• Blush on the cheeks (be sure to
-  apply plenty so dancer doesn’t look washed out in the stage lights)\n
- • Brown or tan on contour cheekbones\, hairline\n• Use a brow pencil
-  (or eyeshadow) to darken the eyebrows\n• Red or Dark Red Lipstick\nDa
- ncers of Color may wear flesh tone tights and flesh tone ballet shoes.\n
- Costume Care Guidelines:\n• Handle costume pieces with care while chan
- ging to prevent damage to delicate fabrics\n• Promptly notify Ballet A
- rkansas in the event of costume damage at the point of discovery\, no ma
- tter how significant\n• Never throw costumes or accessories on the flo
- or\, or hang costumes by their elastic straps\n• Refrain from sitting 
- on the floor while in costume\n• Do not attempt to alter\, mend\, clea
- n\, or launder any costume or accessory\n• Never apply stage make-up w
- hile in costume and shall take great care to refrain from smudging make-
- up on costume during its removal\n• Refrain from the use of spray perf
- ume or cologne while in costume\n• Never wear any garment not assigned
-  to cast member\n• Do not handle or consume food or beverage while in 
- costume\, with the exception of water\n• Do not remove costumes from t
- heir assigned dressing rooms or from the theater\n• Remove all bobby p
- ins used to secure head pieces and wigs following their use\n• Return 
- all headpieces to their assigned bags\n• Comply fully with any and all
-  updates to Ballet Arkansas’ wardrobe policies\n• Do not pack marker
- s\, paints\, colored drinks or anything that may damage or stain costume
- s.
+  Dress Run.\nMANDATORY — production week.\n\n*** STANDING RULES ***\nB
+ A: Call Time is the time dancers should be check-in and backstage - Arri
+ ve 15 minutes before Call Time.\nBA: Mandatory Rehearsals (1st Rehearsal
+ \, Rehearsals after Thanksgiving and Production Week Rehearsals and Perf
+ ormances).\nAll Casts are called unless a cast is named.\nSUBJECT TO CHA
+ NGE — the BA master schedule\, the weekly BA emails and the BA portal 
+ are the official source. Master: https://docs.google.com/spreadsheets/d/
+ 1xWFCPfY5m0aK9d5dnxvALNre-6-N7Cl0kkw24rvm6cE/\n\n*** COSTUME / HAIR / MA
+ KEUP — Coffee ***\nArabian Coffee — Costume (you provide): Flesh-ton
+ e Camisole Leotard\, No tights\; Shoes: Flesh-tone Ballet Shoes\; Makeup
+ : Full Stage Makeup - Mascara Only OK\; Hair: High Bun\, No Part\nFull S
+ tage Makeup Instruction Sheet:\n• Apply foundation and powder matching
+  skintone\n• Light skin tone eye shadow over entire eye\n• Dark brow
+ n eye shadow over crease\n• Medium brown eye shadow blended over brown
+ \n• Black fake eyelashes (note: apply mascara to own lashes before app
+ lication of fake lashes)\n• Apply eyeliner after lashes dry\n• Blush
+  on the cheeks (be sure to apply plenty so dancer doesn’t look washed 
+ out in the stage lights)\n• Brown or tan on contour cheekbones\, hairl
+ ine\n• Use a brow pencil (or eyeshadow) to darken the eyebrows\n• Re
+ d or Dark Red Lipstick\nDancers of Color may wear flesh tone tights and 
+ flesh tone ballet shoes.\nCostume Care Guidelines:\n• Handle costume p
+ ieces with care while changing to prevent damage to delicate fabrics\n
+ • Promptly notify Ballet Arkansas in the event of costume damage at th
+ e point of discovery\, no matter how significant\n• Never throw costum
+ es or accessories on the floor\, or hang costumes by their elastic strap
+ s\n• Refrain from sitting on the floor while in costume\n• Do not at
+ tempt to alter\, mend\, clean\, or launder any costume or accessory\n•
+  Never apply stage make-up while in costume and shall take great care to
+  refrain from smudging make-up on costume during its removal\n• Refrai
+ n from the use of spray perfume or cologne while in costume\n• Never w
+ ear any garment not assigned to cast member\n• Do not handle or consum
+ e food or beverage while in costume\, with the exception of water\n• D
+ o not remove costumes from their assigned dressing rooms or from the the
+ ater\n• Remove all bobby pins used to secure head pieces and wigs foll
+ owing their use\n• Return all headpieces to their assigned bags\n• C
+ omply fully with any and all updates to Ballet Arkansas’ wardrobe poli
+ cies\n• Do not pack markers\, paints\, colored drinks or anything that
+  may damage or stain costumes.
 BEGIN:VALARM
 TRIGGER:-PT1H
 ACTION:DISPLAY
@@ -380,53 +379,52 @@ DESCRIPTION:Nutcracker in 1 hour
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:d571af6c7ef4d3eb@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+UID:887c3fba0c9a8d8b@nutcracker2026
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261210T210000
 DTEND;TZID=America/Chicago:20261210T213000
-SUMMARY:Nutcracker: Cast B Dress Rehearsal – ACT II Notes (Mandatory 
- – Production Week)
+SUMMARY:Nutcracker: Cast B Dress Rehearsal (In Performance Costumes\, Hai
+ r and Makeup) WITH ASO – ACT II Notes (Mandatory – Production Week)
 LOCATION:Robinson Center
-DESCRIPTION:*** THIS DAY ***\nTime: 9:00 PM–9:30 PM.\nIn Performance Co
- stumes\, Hair and Makeup.\nMANDATORY — production week.\n\n*** STANDIN
- G RULES ***\nBA: Call Time is the time dancers should be check-in and ba
- ckstage - Arrive 15 minutes before Call Time.\nBA: Mandatory Rehearsals 
- (1st Rehearsal\, Rehearsals after Thanksgiving and Production Week Rehea
- rsals and Performances).\nAll Casts are called unless a cast is named.\n
- SUBJECT TO CHANGE — the BA master schedule\, the weekly BA emails and 
- the BA portal are the official source. Master: https://docs.google.com/s
- preadsheets/d/1xWFCPfY5m0aK9d5dnxvALNre-6-N7Cl0kkw24rvm6cE/\n\n*** COSTU
- ME / HAIR / MAKEUP — Coffee ***\nArabian Coffee — Costume (you provi
- de): Flesh-tone Camisole Leotard\, No tights\; Shoes: Flesh-tone Ballet 
- Shoes\; Makeup: Full Stage Makeup - Mascara Only OK\; Hair: High Bun\, N
- o Part\nFull Stage Makeup Instruction Sheet:\n• Apply foundation and p
- owder matching skintone\n• Light skin tone eye shadow over entire eye\
- n• Dark brown eye shadow over crease\n• Medium brown eye shadow blen
- ded over brown\n• Black fake eyelashes (note: apply mascara to own las
- hes before application of fake lashes)\n• Apply eyeliner after lashes 
- dry\n• Blush on the cheeks (be sure to apply plenty so dancer doesn’
- t look washed out in the stage lights)\n• Brown or tan on contour chee
- kbones\, hairline\n• Use a brow pencil (or eyeshadow) to darken the ey
- ebrows\n• Red or Dark Red Lipstick\nDancers of Color may wear flesh to
- ne tights and flesh tone ballet shoes.\nCostume Care Guidelines:\n• Ha
- ndle costume pieces with care while changing to prevent damage to delica
- te fabrics\n• Promptly notify Ballet Arkansas in the event of costume 
- damage at the point of discovery\, no matter how significant\n• Never 
- throw costumes or accessories on the floor\, or hang costumes by their e
- lastic straps\n• Refrain from sitting on the floor while in costume\n
- • Do not attempt to alter\, mend\, clean\, or launder any costume or a
- ccessory\n• Never apply stage make-up while in costume and shall take 
- great care to refrain from smudging make-up on costume during its remova
- l\n• Refrain from the use of spray perfume or cologne while in costume
- \n• Never wear any garment not assigned to cast member\n• Do not han
- dle or consume food or beverage while in costume\, with the exception of
-  water\n• Do not remove costumes from their assigned dressing rooms or
-  from the theater\n• Remove all bobby pins used to secure head pieces 
- and wigs following their use\n• Return all headpieces to their assigne
- d bags\n• Comply fully with any and all updates to Ballet Arkansas’ 
- wardrobe policies\n• Do not pack markers\, paints\, colored drinks or 
- anything that may damage or stain costumes.
+DESCRIPTION:*** THIS DAY ***\nTime: 9:00 PM–9:30 PM.\nMANDATORY — pro
+ duction week.\n\n*** STANDING RULES ***\nBA: Call Time is the time dance
+ rs should be check-in and backstage - Arrive 15 minutes before Call Time
+ .\nBA: Mandatory Rehearsals (1st Rehearsal\, Rehearsals after Thanksgivi
+ ng and Production Week Rehearsals and Performances).\nAll Casts are call
+ ed unless a cast is named.\nSUBJECT TO CHANGE — the BA master schedule
+ \, the weekly BA emails and the BA portal are the official source. Maste
+ r: https://docs.google.com/spreadsheets/d/1xWFCPfY5m0aK9d5dnxvALNre-6-N7
+ Cl0kkw24rvm6cE/\n\n*** COSTUME / HAIR / MAKEUP — Coffee ***\nArabian C
+ offee — Costume (you provide): Flesh-tone Camisole Leotard\, No tights
+ \; Shoes: Flesh-tone Ballet Shoes\; Makeup: Full Stage Makeup - Mascara 
+ Only OK\; Hair: High Bun\, No Part\nFull Stage Makeup Instruction Sheet:
+ \n• Apply foundation and powder matching skintone\n• Light skin tone
+  eye shadow over entire eye\n• Dark brown eye shadow over crease\n• 
+ Medium brown eye shadow blended over brown\n• Black fake eyelashes (no
+ te: apply mascara to own lashes before application of fake lashes)\n• 
+ Apply eyeliner after lashes dry\n• Blush on the cheeks (be sure to app
+ ly plenty so dancer doesn’t look washed out in the stage lights)\n• 
+ Brown or tan on contour cheekbones\, hairline\n• Use a brow pencil (or
+  eyeshadow) to darken the eyebrows\n• Red or Dark Red Lipstick\nDancer
+ s of Color may wear flesh tone tights and flesh tone ballet shoes.\nCost
+ ume Care Guidelines:\n• Handle costume pieces with care while changing
+  to prevent damage to delicate fabrics\n• Promptly notify Ballet Arkan
+ sas in the event of costume damage at the point of discovery\, no matter
+  how significant\n• Never throw costumes or accessories on the floor\,
+  or hang costumes by their elastic straps\n• Refrain from sitting on t
+ he floor while in costume\n• Do not attempt to alter\, mend\, clean\, 
+ or launder any costume or accessory\n• Never apply stage make-up while
+  in costume and shall take great care to refrain from smudging make-up o
+ n costume during its removal\n• Refrain from the use of spray perfume 
+ or cologne while in costume\n• Never wear any garment not assigned to 
+ cast member\n• Do not handle or consume food or beverage while in cost
+ ume\, with the exception of water\n• Do not remove costumes from their
+  assigned dressing rooms or from the theater\n• Remove all bobby pins 
+ used to secure head pieces and wigs following their use\n• Return all 
+ headpieces to their assigned bags\n• Comply fully with any and all upd
+ ates to Ballet Arkansas’ wardrobe policies\n• Do not pack markers\, 
+ paints\, colored drinks or anything that may damage or stain costumes.
 BEGIN:VALARM
 TRIGGER:-PT1H
 ACTION:DISPLAY
@@ -435,8 +433,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7758c57644cc2d7e@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261212T144500
 DTEND;TZID=America/Chicago:20261212T162000
 SUMMARY:Nutcracker: Cast B @ 2:30 PM – ACT II Cast B (Mandatory – Pro
@@ -490,8 +488,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:46b0617fdeebd3e1@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261212T194500
 DTEND;TZID=America/Chicago:20261212T212000
 SUMMARY:Nutcracker: Cast B @ 7:30PM – ACT II Cast B (Mandatory – Prod

@@ -26,8 +26,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d6738a8dcde5b442@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20260913T130000
 DTEND;TZID=America/Chicago:20260913T150000
 SUMMARY:Nutcracker: Party Children/Clara/Fritz (1st rehearsal – MANDATO
@@ -48,8 +48,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0f72d250c30def1f@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20260920T130000
 DTEND;TZID=America/Chicago:20260920T150000
 SUMMARY:Nutcracker: Party Children/Clara/Fritz
@@ -69,8 +69,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a04a5690a70c025a@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20260926T130000
 DTEND;TZID=America/Chicago:20260926T140000
 SUMMARY:Nutcracker: Party Children (Costume fitting – MANDATORY)
@@ -90,8 +90,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:54f854b7bd8e9872@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20260927T130000
 DTEND;TZID=America/Chicago:20260927T150000
 SUMMARY:Nutcracker: Party Children/Clara/Fritz
@@ -111,8 +111,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e7c6db7de80b206f@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261002T163000
 DTEND;TZID=America/Chicago:20261002T183000
 SUMMARY:Nutcracker: Fittings\, As Called (Costume fitting – as called)
@@ -133,8 +133,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d16ddabcb028dfb5@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261004T130000
 DTEND;TZID=America/Chicago:20261004T150000
 SUMMARY:Nutcracker: Party Children/Clara/Fritz
@@ -154,8 +154,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:57b9d29f96e86651@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261011T130000
 DTEND;TZID=America/Chicago:20261011T150000
 SUMMARY:Nutcracker: Party Children/Clara/Fritz
@@ -175,8 +175,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3fabc6226f7c14db@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261011T130000
 DTEND;TZID=America/Chicago:20261011T150000
 SUMMARY:Nutcracker: Party Adults
@@ -196,8 +196,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2b4f92128b65de57@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261018T130000
 DTEND;TZID=America/Chicago:20261018T150000
 SUMMARY:Nutcracker: Party Children/Clara/Fritz
@@ -217,8 +217,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b11832ed231a2bcb@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261018T130000
 DTEND;TZID=America/Chicago:20261018T150000
 SUMMARY:Nutcracker: Party Adults
@@ -238,8 +238,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:da41d0a46b535b6a@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261030T170000
 DTEND;TZID=America/Chicago:20261030T180000
 SUMMARY:Nutcracker: Party Adults (Costume fitting – MANDATORY)
@@ -259,8 +259,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3fe52af78f3d1ad6@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261101T130000
 DTEND;TZID=America/Chicago:20261101T150000
 SUMMARY:Nutcracker: Party Children/Clara/Fritz
@@ -280,8 +280,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2fb71c44cd735192@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261101T130000
 DTEND;TZID=America/Chicago:20261101T160000
 SUMMARY:Nutcracker: Party Adults
@@ -301,8 +301,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:447d9101d2693093@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261108T130000
 DTEND;TZID=America/Chicago:20261108T150000
 SUMMARY:Nutcracker: Party Children/Clara/Fritz
@@ -322,8 +322,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:495f981d4e634f70@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261108T130000
 DTEND;TZID=America/Chicago:20261108T160000
 SUMMARY:Nutcracker: Party Adults
@@ -343,8 +343,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8ec3cdb93ab711fd@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261115T130000
 DTEND;TZID=America/Chicago:20261115T143000
 SUMMARY:Nutcracker: Party Cast A + Party Adults
@@ -364,8 +364,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:64e8da1ce294b881@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261115T130000
 DTEND;TZID=America/Chicago:20261115T160000
 SUMMARY:Nutcracker: Party Adults (Join Studio 2)
@@ -385,8 +385,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1276eac517fc9838@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261122T130000
 DTEND;TZID=America/Chicago:20261122T143000
 SUMMARY:Nutcracker: Party Cast A w/Party Adults
@@ -406,8 +406,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5786f40478a5a8ce@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261122T130000
 DTEND;TZID=America/Chicago:20261122T160000
 SUMMARY:Nutcracker: Party Adults
@@ -427,8 +427,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3075bd6778c08cbe@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261204T170000
 DTEND;TZID=America/Chicago:20261204T181500
 SUMMARY:Nutcracker: Party Cast A w/ Company AT BALLET ARKANSAS (Mandatory
@@ -449,8 +449,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f9a4a0076c5f4039@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261208T191500
 DTEND;TZID=America/Chicago:20261208T210000
 SUMMARY:Nutcracker: Spacing Rehearsal Both Casts – Party Scene (Mandato
@@ -473,54 +473,53 @@ DESCRIPTION:Nutcracker in 1 hour
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:853bef6e71a75a7c@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+UID:1dcacc5ee30f4979@nutcracker2026
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261209T180000
 DTEND;TZID=America/Chicago:20261209T194500
-SUMMARY:Nutcracker: Cast A Dress Rehearsal – ACT I Cast A (Mandatory 
- – Production Week)
+SUMMARY:Nutcracker: Cast A Dress Rehearsal (In Performance Costumes\, Hai
+ r and Makeup) WITH ASO – ACT I Cast A (Mandatory – Production Week)
 LOCATION:Robinson Center
 DESCRIPTION:*** THIS DAY ***\nCALL TIME 6:00 PM — be checked in and bac
  kstage by then. ARRIVE BY 5:45 PM.\nOn stage: 7:00 PM–7:45 PM.\nACT I 
- Dress Run\; In Performance Costumes\, Hair and Makeup.\nMANDATORY — pr
- oduction week.\n\n*** STANDING RULES ***\nBA: Call Time is the time danc
- ers should be check-in and backstage - Arrive 15 minutes before Call Tim
- e.\nBA: Mandatory Rehearsals (1st Rehearsal\, Rehearsals after Thanksgiv
- ing and Production Week Rehearsals and Performances).\nAll Casts are cal
- led unless a cast is named.\nSUBJECT TO CHANGE — the BA master schedul
- e\, the weekly BA emails and the BA portal are the official source. Mast
- er: https://docs.google.com/spreadsheets/d/1xWFCPfY5m0aK9d5dnxvALNre-6-N
- 7Cl0kkw24rvm6cE/\n\n*** COSTUME / HAIR / MAKEUP — Party Children ***\n
- Party Children — Costume (you provide): Pink Seamless Tights\, Flesh-t
- one camisole leotard Male: Black Tights\; Shoes: Pink Ballet Shoes\, no 
- ribbons Male: Black Ballet Shoes\; Makeup: Light Stage Makeup\; Hair: Ha
- lf Up-Half Down\, Curls (natural or curled) Male: Neat and out of the ey
- es\; Accessories (BA provides): Hair Bows Male: N/A\; Prop (BA provides)
- : Dolls/Hobby Horse\nLight Stage Makeup Instruction Sheet:\n• Powder m
- atching skintone\n• Light brown eye shadow applied to the crease with 
- an eye shadow brush\n• Dark Brown/Black eyeliner and black mascara. No
-  fake lashes.\n• Blush on the cheeks (be sure to apply plenty so dance
- r doesn’t look washed out in the stage lights)\n• Red or Dark Red li
- pstick\nDancers of Color may wear flesh tone tights and flesh tone balle
- t shoes.\nCostume Care Guidelines:\n• Handle costume pieces with care 
- while changing to prevent damage to delicate fabrics\n• Promptly notif
- y Ballet Arkansas in the event of costume damage at the point of discove
- ry\, no matter how significant\n• Never throw costumes or accessories 
- on the floor\, or hang costumes by their elastic straps\n• Refrain fro
- m sitting on the floor while in costume\n• Do not attempt to alter\, m
- end\, clean\, or launder any costume or accessory\n• Never apply stage
-  make-up while in costume and shall take great care to refrain from smud
- ging make-up on costume during its removal\n• Refrain from the use of 
- spray perfume or cologne while in costume\n• Never wear any garment no
- t assigned to cast member\n• Do not handle or consume food or beverage
-  while in costume\, with the exception of water\n• Do not remove costu
- mes from their assigned dressing rooms or from the theater\n• Remove a
- ll bobby pins used to secure head pieces and wigs following their use\n
- • Return all headpieces to their assigned bags\n• Comply fully with 
- any and all updates to Ballet Arkansas’ wardrobe policies\n• Do not 
- pack markers\, paints\, colored drinks or anything that may damage or st
- ain costumes.
+ Dress Rehearsal.\nMANDATORY — production week.\n\n*** STANDING RULES *
+ **\nBA: Call Time is the time dancers should be check-in and backstage -
+  Arrive 15 minutes before Call Time.\nBA: Mandatory Rehearsals (1st Rehe
+ arsal\, Rehearsals after Thanksgiving and Production Week Rehearsals and
+  Performances).\nAll Casts are called unless a cast is named.\nSUBJECT T
+ O CHANGE — the BA master schedule\, the weekly BA emails and the BA po
+ rtal are the official source. Master: https://docs.google.com/spreadshee
+ ts/d/1xWFCPfY5m0aK9d5dnxvALNre-6-N7Cl0kkw24rvm6cE/\n\n*** COSTUME / HAIR
+  / MAKEUP — Party Children ***\nParty Children — Costume (you provid
+ e): Pink Seamless Tights\, Flesh-tone camisole leotard Male: Black Tight
+ s\; Shoes: Pink Ballet Shoes\, no ribbons Male: Black Ballet Shoes\; Mak
+ eup: Light Stage Makeup\; Hair: Half Up-Half Down\, Curls (natural or cu
+ rled) Male: Neat and out of the eyes\; Accessories (BA provides): Hair B
+ ows Male: N/A\; Prop (BA provides): Dolls/Hobby Horse\nLight Stage Makeu
+ p Instruction Sheet:\n• Powder matching skintone\n• Light brown eye 
+ shadow applied to the crease with an eye shadow brush\n• Dark Brown/Bl
+ ack eyeliner and black mascara. No fake lashes.\n• Blush on the cheeks
+  (be sure to apply plenty so dancer doesn’t look washed out in the sta
+ ge lights)\n• Red or Dark Red lipstick\nDancers of Color may wear fles
+ h tone tights and flesh tone ballet shoes.\nCostume Care Guidelines:\n
+ • Handle costume pieces with care while changing to prevent damage to 
+ delicate fabrics\n• Promptly notify Ballet Arkansas in the event of co
+ stume damage at the point of discovery\, no matter how significant\n• 
+ Never throw costumes or accessories on the floor\, or hang costumes by t
+ heir elastic straps\n• Refrain from sitting on the floor while in cost
+ ume\n• Do not attempt to alter\, mend\, clean\, or launder any costume
+  or accessory\n• Never apply stage make-up while in costume and shall 
+ take great care to refrain from smudging make-up on costume during its r
+ emoval\n• Refrain from the use of spray perfume or cologne while in co
+ stume\n• Never wear any garment not assigned to cast member\n• Do no
+ t handle or consume food or beverage while in costume\, with the excepti
+ on of water\n• Do not remove costumes from their assigned dressing roo
+ ms or from the theater\n• Remove all bobby pins used to secure head pi
+ eces and wigs following their use\n• Return all headpieces to their as
+ signed bags\n• Comply fully with any and all updates to Ballet Arkansa
+ s’ wardrobe policies\n• Do not pack markers\, paints\, colored drink
+ s or anything that may damage or stain costumes.
 BEGIN:VALARM
 TRIGGER:-PT1H
 ACTION:DISPLAY
@@ -529,8 +528,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:22211c29f8515414@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261210T093000
 DTEND;TZID=America/Chicago:20261210T110000
 SUMMARY:Nutcracker: Cast A School Show @ 10:30 AM – ACT I Cast A (Party
@@ -584,8 +583,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c1a9da0190ec7e0f@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261211T183000
 DTEND;TZID=America/Chicago:20261211T201500
 SUMMARY:Nutcracker: Cast A @ 7:30PM – ACT I Party Cast A (Mandatory –
@@ -638,8 +637,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ea21afc5808edf35@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261213T133000
 DTEND;TZID=America/Chicago:20261213T151500
 SUMMARY:Nutcracker: Cast A @ 2:30 PM – ACT I Party Cast A (Mandatory 

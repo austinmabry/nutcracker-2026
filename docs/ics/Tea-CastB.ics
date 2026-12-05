@@ -26,8 +26,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:1aa0244924f5d3b4@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20260912T140000
 DTEND;TZID=America/Chicago:20260912T150000
 SUMMARY:Nutcracker: Tea (1st rehearsal – MANDATORY)
@@ -47,8 +47,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1aa0244924f5d3b4@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20260912T150000
 DTEND;TZID=America/Chicago:20260912T152000
 SUMMARY:Nutcracker: Tea (Costume fitting – MANDATORY)
@@ -68,8 +68,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:788afb5d59d33b9c@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20260919T140000
 DTEND;TZID=America/Chicago:20260919T150000
 SUMMARY:Nutcracker: Tea
@@ -89,8 +89,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f6dc3e6e2dac375f@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20260926T140000
 DTEND;TZID=America/Chicago:20260926T150000
 SUMMARY:Nutcracker: Tea
@@ -110,8 +110,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e1e027a49f813407@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261002T163000
 DTEND;TZID=America/Chicago:20261002T183000
 SUMMARY:Nutcracker: Fittings\, As Called (Costume fitting – as called)
@@ -132,8 +132,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bd2b06d11f6a7d43@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261003T140000
 DTEND;TZID=America/Chicago:20261003T150000
 SUMMARY:Nutcracker: Tea
@@ -153,8 +153,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:af59898fded79034@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261010T140000
 DTEND;TZID=America/Chicago:20261010T150000
 SUMMARY:Nutcracker: Tea
@@ -174,8 +174,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cd570da96c2fcebd@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261017T140000
 DTEND;TZID=America/Chicago:20261017T150000
 SUMMARY:Nutcracker: Tea
@@ -195,8 +195,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eb5db9f54b51f711@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261031T140000
 DTEND;TZID=America/Chicago:20261031T150000
 SUMMARY:Nutcracker: Tea
@@ -216,8 +216,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5ed457ca3e574938@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261107T140000
 DTEND;TZID=America/Chicago:20261107T150000
 SUMMARY:Nutcracker: Tea
@@ -237,8 +237,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:96ca2e62a499bb23@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261114T140000
 DTEND;TZID=America/Chicago:20261114T150000
 SUMMARY:Nutcracker: Tea
@@ -258,8 +258,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a68d4673f4fe1d82@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261121T140000
 DTEND;TZID=America/Chicago:20261121T150000
 SUMMARY:Nutcracker: Tea
@@ -279,8 +279,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c0b466b61d0815af@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261205T140000
 DTEND;TZID=America/Chicago:20261205T150000
 SUMMARY:Nutcracker: Tea/Hot Chocolate AT SHUFFLES (Mandatory – w/ Compa
@@ -301,8 +301,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f81ba9e91b62f07c@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261207T174500
 DTEND;TZID=America/Chicago:20261207T191500
 SUMMARY:Nutcracker: Spacing Rehearsal Both Casts – Coffee\, Tea\, Candy
@@ -326,8 +326,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:73e0142cfb58d9f6@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261209T153000
 DTEND;TZID=America/Chicago:20261209T170000
 SUMMARY:Nutcracker: Student Matinee Tech Rehearsal – Snow\, Flowers\, C
@@ -350,55 +350,55 @@ DESCRIPTION:Nutcracker in 1 hour
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:84e0cbaae928a106@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+UID:04e334a8a4d9c841@nutcracker2026
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261210T193000
 DTEND;TZID=America/Chicago:20261210T205000
-SUMMARY:Nutcracker: Cast B Dress Rehearsal – ACT II Cast B (Mandatory 
- – Production Week)
+SUMMARY:Nutcracker: Cast B Dress Rehearsal (In Performance Costumes\, Hai
+ r and Makeup) WITH ASO – ACT II Cast B (Mandatory – Production Week)
 LOCATION:Robinson Center
 DESCRIPTION:*** THIS DAY ***\nCALL TIME 7:30 PM — be checked in and bac
  kstage by then. ARRIVE BY 7:15 PM.\nOn stage: 8:10 PM–8:50 PM.\nACT II
-  Dress Run\; In Performance Costumes\, Hair and Makeup.\nMANDATORY — p
- roduction week.\n\n*** STANDING RULES ***\nBA: Call Time is the time dan
- cers should be check-in and backstage - Arrive 15 minutes before Call Ti
- me.\nBA: Mandatory Rehearsals (1st Rehearsal\, Rehearsals after Thanksgi
- ving and Production Week Rehearsals and Performances).\nAll Casts are ca
- lled unless a cast is named.\nSUBJECT TO CHANGE — the BA master schedu
- le\, the weekly BA emails and the BA portal are the official source. Mas
- ter: https://docs.google.com/spreadsheets/d/1xWFCPfY5m0aK9d5dnxvALNre-6-
- N7Cl0kkw24rvm6cE/\n\n*** COSTUME / HAIR / MAKEUP — Tea ***\nChinese Te
- a — Costume (you provide): Pink Seamless Tights\, Flesh-tone camisole 
- leotard\; Shoes: Pink Pointe Shoes w/ ribbons & elastics (clean\, quiet\
- , unpancacked)\; Makeup: Full Stage Makeup - Mascara Only OK\; Hair: Hig
- h Bun\, No Part\nFull Stage Makeup Instruction Sheet:\n• Apply foundat
- ion and powder matching skintone\n• Light skin tone eye shadow over en
- tire eye\n• Dark brown eye shadow over crease\n• Medium brown eye sh
- adow blended over brown\n• Black fake eyelashes (note: apply mascara t
- o own lashes before application of fake lashes)\n• Apply eyeliner afte
- r lashes dry\n• Blush on the cheeks (be sure to apply plenty so dancer
-  doesn’t look washed out in the stage lights)\n• Brown or tan on con
- tour cheekbones\, hairline\n• Use a brow pencil (or eyeshadow) to dark
- en the eyebrows\n• Red or Dark Red Lipstick\nDancers of Color may wear
-  flesh tone tights and flesh tone ballet shoes.\nCostume Care Guidelines
- :\n• Handle costume pieces with care while changing to prevent damage 
- to delicate fabrics\n• Promptly notify Ballet Arkansas in the event of
-  costume damage at the point of discovery\, no matter how significant\n
- • Never throw costumes or accessories on the floor\, or hang costumes 
- by their elastic straps\n• Refrain from sitting on the floor while in 
- costume\n• Do not attempt to alter\, mend\, clean\, or launder any cos
- tume or accessory\n• Never apply stage make-up while in costume and sh
- all take great care to refrain from smudging make-up on costume during i
- ts removal\n• Refrain from the use of spray perfume or cologne while i
- n costume\n• Never wear any garment not assigned to cast member\n• D
- o not handle or consume food or beverage while in costume\, with the exc
- eption of water\n• Do not remove costumes from their assigned dressing
-  rooms or from the theater\n• Remove all bobby pins used to secure hea
- d pieces and wigs following their use\n• Return all headpieces to thei
- r assigned bags\n• Comply fully with any and all updates to Ballet Ark
- ansas’ wardrobe policies\n• Do not pack markers\, paints\, colored d
- rinks or anything that may damage or stain costumes.
+  Dress Run.\nMANDATORY — production week.\n\n*** STANDING RULES ***\nB
+ A: Call Time is the time dancers should be check-in and backstage - Arri
+ ve 15 minutes before Call Time.\nBA: Mandatory Rehearsals (1st Rehearsal
+ \, Rehearsals after Thanksgiving and Production Week Rehearsals and Perf
+ ormances).\nAll Casts are called unless a cast is named.\nSUBJECT TO CHA
+ NGE — the BA master schedule\, the weekly BA emails and the BA portal 
+ are the official source. Master: https://docs.google.com/spreadsheets/d/
+ 1xWFCPfY5m0aK9d5dnxvALNre-6-N7Cl0kkw24rvm6cE/\n\n*** COSTUME / HAIR / MA
+ KEUP — Tea ***\nChinese Tea — Costume (you provide): Pink Seamless T
+ ights\, Flesh-tone camisole leotard\; Shoes: Pink Pointe Shoes w/ ribbon
+ s & elastics (clean\, quiet\, unpancacked)\; Makeup: Full Stage Makeup -
+  Mascara Only OK\; Hair: High Bun\, No Part\nFull Stage Makeup Instructi
+ on Sheet:\n• Apply foundation and powder matching skintone\n• Light 
+ skin tone eye shadow over entire eye\n• Dark brown eye shadow over cre
+ ase\n• Medium brown eye shadow blended over brown\n• Black fake eyel
+ ashes (note: apply mascara to own lashes before application of fake lash
+ es)\n• Apply eyeliner after lashes dry\n• Blush on the cheeks (be su
+ re to apply plenty so dancer doesn’t look washed out in the stage ligh
+ ts)\n• Brown or tan on contour cheekbones\, hairline\n• Use a brow p
+ encil (or eyeshadow) to darken the eyebrows\n• Red or Dark Red Lipstic
+ k\nDancers of Color may wear flesh tone tights and flesh tone ballet sho
+ es.\nCostume Care Guidelines:\n• Handle costume pieces with care while
+  changing to prevent damage to delicate fabrics\n• Promptly notify Bal
+ let Arkansas in the event of costume damage at the point of discovery\, 
+ no matter how significant\n• Never throw costumes or accessories on th
+ e floor\, or hang costumes by their elastic straps\n• Refrain from sit
+ ting on the floor while in costume\n• Do not attempt to alter\, mend\,
+  clean\, or launder any costume or accessory\n• Never apply stage make
+ -up while in costume and shall take great care to refrain from smudging 
+ make-up on costume during its removal\n• Refrain from the use of spray
+  perfume or cologne while in costume\n• Never wear any garment not ass
+ igned to cast member\n• Do not handle or consume food or beverage whil
+ e in costume\, with the exception of water\n• Do not remove costumes f
+ rom their assigned dressing rooms or from the theater\n• Remove all bo
+ bby pins used to secure head pieces and wigs following their use\n• Re
+ turn all headpieces to their assigned bags\n• Comply fully with any an
+ d all updates to Ballet Arkansas’ wardrobe policies\n• Do not pack m
+ arkers\, paints\, colored drinks or anything that may damage or stain co
+ stumes.
 BEGIN:VALARM
 TRIGGER:-PT1H
 ACTION:DISPLAY
@@ -406,54 +406,53 @@ DESCRIPTION:Nutcracker in 1 hour
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:54afb4bed5c18fcb@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+UID:d76a75e15af0f671@nutcracker2026
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261210T210000
 DTEND;TZID=America/Chicago:20261210T213000
-SUMMARY:Nutcracker: Cast B Dress Rehearsal – ACT II Notes (Mandatory 
- – Production Week)
+SUMMARY:Nutcracker: Cast B Dress Rehearsal (In Performance Costumes\, Hai
+ r and Makeup) WITH ASO – ACT II Notes (Mandatory – Production Week)
 LOCATION:Robinson Center
-DESCRIPTION:*** THIS DAY ***\nTime: 9:00 PM–9:30 PM.\nIn Performance Co
- stumes\, Hair and Makeup.\nMANDATORY — production week.\n\n*** STANDIN
- G RULES ***\nBA: Call Time is the time dancers should be check-in and ba
- ckstage - Arrive 15 minutes before Call Time.\nBA: Mandatory Rehearsals 
- (1st Rehearsal\, Rehearsals after Thanksgiving and Production Week Rehea
- rsals and Performances).\nAll Casts are called unless a cast is named.\n
- SUBJECT TO CHANGE — the BA master schedule\, the weekly BA emails and 
- the BA portal are the official source. Master: https://docs.google.com/s
- preadsheets/d/1xWFCPfY5m0aK9d5dnxvALNre-6-N7Cl0kkw24rvm6cE/\n\n*** COSTU
- ME / HAIR / MAKEUP — Tea ***\nChinese Tea — Costume (you provide): P
- ink Seamless Tights\, Flesh-tone camisole leotard\; Shoes: Pink Pointe S
- hoes w/ ribbons & elastics (clean\, quiet\, unpancacked)\; Makeup: Full 
- Stage Makeup - Mascara Only OK\; Hair: High Bun\, No Part\nFull Stage Ma
- keup Instruction Sheet:\n• Apply foundation and powder matching skinto
- ne\n• Light skin tone eye shadow over entire eye\n• Dark brown eye s
- hadow over crease\n• Medium brown eye shadow blended over brown\n• B
- lack fake eyelashes (note: apply mascara to own lashes before applicatio
- n of fake lashes)\n• Apply eyeliner after lashes dry\n• Blush on the
-  cheeks (be sure to apply plenty so dancer doesn’t look washed out in 
- the stage lights)\n• Brown or tan on contour cheekbones\, hairline\n
- • Use a brow pencil (or eyeshadow) to darken the eyebrows\n• Red or 
- Dark Red Lipstick\nDancers of Color may wear flesh tone tights and flesh
-  tone ballet shoes.\nCostume Care Guidelines:\n• Handle costume pieces
-  with care while changing to prevent damage to delicate fabrics\n• Pro
- mptly notify Ballet Arkansas in the event of costume damage at the point
-  of discovery\, no matter how significant\n• Never throw costumes or a
- ccessories on the floor\, or hang costumes by their elastic straps\n• 
- Refrain from sitting on the floor while in costume\n• Do not attempt t
- o alter\, mend\, clean\, or launder any costume or accessory\n• Never 
- apply stage make-up while in costume and shall take great care to refrai
- n from smudging make-up on costume during its removal\n• Refrain from 
- the use of spray perfume or cologne while in costume\n• Never wear any
-  garment not assigned to cast member\n• Do not handle or consume food 
- or beverage while in costume\, with the exception of water\n• Do not r
- emove costumes from their assigned dressing rooms or from the theater\n
- • Remove all bobby pins used to secure head pieces and wigs following 
- their use\n• Return all headpieces to their assigned bags\n• Comply 
- fully with any and all updates to Ballet Arkansas’ wardrobe policies\n
- • Do not pack markers\, paints\, colored drinks or anything that may d
- amage or stain costumes.
+DESCRIPTION:*** THIS DAY ***\nTime: 9:00 PM–9:30 PM.\nMANDATORY — pro
+ duction week.\n\n*** STANDING RULES ***\nBA: Call Time is the time dance
+ rs should be check-in and backstage - Arrive 15 minutes before Call Time
+ .\nBA: Mandatory Rehearsals (1st Rehearsal\, Rehearsals after Thanksgivi
+ ng and Production Week Rehearsals and Performances).\nAll Casts are call
+ ed unless a cast is named.\nSUBJECT TO CHANGE — the BA master schedule
+ \, the weekly BA emails and the BA portal are the official source. Maste
+ r: https://docs.google.com/spreadsheets/d/1xWFCPfY5m0aK9d5dnxvALNre-6-N7
+ Cl0kkw24rvm6cE/\n\n*** COSTUME / HAIR / MAKEUP — Tea ***\nChinese Tea 
+ — Costume (you provide): Pink Seamless Tights\, Flesh-tone camisole le
+ otard\; Shoes: Pink Pointe Shoes w/ ribbons & elastics (clean\, quiet\, 
+ unpancacked)\; Makeup: Full Stage Makeup - Mascara Only OK\; Hair: High 
+ Bun\, No Part\nFull Stage Makeup Instruction Sheet:\n• Apply foundatio
+ n and powder matching skintone\n• Light skin tone eye shadow over enti
+ re eye\n• Dark brown eye shadow over crease\n• Medium brown eye shad
+ ow blended over brown\n• Black fake eyelashes (note: apply mascara to 
+ own lashes before application of fake lashes)\n• Apply eyeliner after 
+ lashes dry\n• Blush on the cheeks (be sure to apply plenty so dancer d
+ oesn’t look washed out in the stage lights)\n• Brown or tan on conto
+ ur cheekbones\, hairline\n• Use a brow pencil (or eyeshadow) to darken
+  the eyebrows\n• Red or Dark Red Lipstick\nDancers of Color may wear f
+ lesh tone tights and flesh tone ballet shoes.\nCostume Care Guidelines:\
+ n• Handle costume pieces with care while changing to prevent damage to
+  delicate fabrics\n• Promptly notify Ballet Arkansas in the event of c
+ ostume damage at the point of discovery\, no matter how significant\n•
+  Never throw costumes or accessories on the floor\, or hang costumes by 
+ their elastic straps\n• Refrain from sitting on the floor while in cos
+ tume\n• Do not attempt to alter\, mend\, clean\, or launder any costum
+ e or accessory\n• Never apply stage make-up while in costume and shall
+  take great care to refrain from smudging make-up on costume during its 
+ removal\n• Refrain from the use of spray perfume or cologne while in c
+ ostume\n• Never wear any garment not assigned to cast member\n• Do n
+ ot handle or consume food or beverage while in costume\, with the except
+ ion of water\n• Do not remove costumes from their assigned dressing ro
+ oms or from the theater\n• Remove all bobby pins used to secure head p
+ ieces and wigs following their use\n• Return all headpieces to their a
+ ssigned bags\n• Comply fully with any and all updates to Ballet Arkans
+ as’ wardrobe policies\n• Do not pack markers\, paints\, colored drin
+ ks or anything that may damage or stain costumes.
 BEGIN:VALARM
 TRIGGER:-PT1H
 ACTION:DISPLAY
@@ -462,8 +461,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:01ab2bf8fffcb078@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261211T101500
 DTEND;TZID=America/Chicago:20261211T114500
 SUMMARY:Nutcracker: Cast B School Show @ 10:30 AM – ACT II Cast B (Hot 
@@ -519,8 +518,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ec96ed74006bee26@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261212T144500
 DTEND;TZID=America/Chicago:20261212T162000
 SUMMARY:Nutcracker: Cast B @ 2:30 PM – ACT II Cast B (Mandatory – Pro
@@ -575,8 +574,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cf379eb4b400d782@nutcracker2026
-DTSTAMP:20261205T080527Z
-SEQUENCE:2026120508
+DTSTAMP:20261205T204252Z
+SEQUENCE:2026120520
 DTSTART;TZID=America/Chicago:20261212T194500
 DTEND;TZID=America/Chicago:20261212T212000
 SUMMARY:Nutcracker: Cast B @ 7:30PM – ACT II Cast B (Mandatory – Prod
