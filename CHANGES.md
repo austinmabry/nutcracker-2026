@@ -246,3 +246,11 @@ Each sync that changes the schedule appends a dated entry here.
 - ADDED: 2026-12-10 19:30–20:50 | Cast B Dress Rehearsal (In Performance Costumes, Hair and Makeup) WITH ASO – ACT II Cast B | B | Robinson Center
 - ADDED: 2026-12-10 19:45–20:00 | Cast B Dress Rehearsal (In Performance Costumes, Hair and Makeup) WITH ASO – ACT 1 Notes | B | Robinson Center
 - ADDED: 2026-12-10 21:00–21:30 | Cast B Dress Rehearsal (In Performance Costumes, Hair and Makeup) WITH ASO – ACT II Notes | B | Robinson Center
+
+## Dec 7, 2026 2:37 AM
+- REMOVED: 2026-12-09 15:30–17:00 | Student Matinee Tech Rehearsal – Snow, Flowers, Clara, Nutcracker Prince, Tea, All Understudies | All | Robinson Center
+- REMOVED: 2026-12-10 10:15–11:45 | Cast A School Show @ 10:30 AM – ACT II Cast A (Hot Chocolate, Tea, Candy Cane, Flowers) | A | Robinson Center
+- REMOVED: 2026-12-11 10:15–11:45 | Cast B School Show @ 10:30 AM – ACT II Cast B (Hot Chocolate, Tea, Candy Cane, Flowers) | B | Robinson Center
+- ADDED: 2026-12-09 15:30–17:00 | Student Matinee Tech Rehearsal – Snow, Flowers, Clara, Nutcracker Prince, Tea Cast B, All Understudies | B | Robinson Center
+- ADDED: 2026-12-10 10:00–11:45 | Cast A School Show @ 10:30 AM – ACT II Cast A (Hot Chocolate, Tea, Candy Cane, Flowers) | A | Robinson Center
+- ADDED: 2026-12-11 10:00–11:45 | Cast B School Show @ 10:30 AM – ACT II Cast B (Hot Chocolate, Tea, Candy Cane, Flowers) | B | Robinson Center

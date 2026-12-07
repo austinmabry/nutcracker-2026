@@ -26,8 +26,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:b91587417eda00fb@nutcracker2026
-DTSTAMP:20261205T204252Z
-SEQUENCE:2026120520
+DTSTAMP:20261207T083758Z
+SEQUENCE:2026120708
 DTSTART;TZID=America/Chicago:20260912T150000
 DTEND;TZID=America/Chicago:20260912T160000
 SUMMARY:Nutcracker: Candy Cane (1st rehearsal – MANDATORY)
@@ -47,8 +47,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4f057cd043a62be5@nutcracker2026
-DTSTAMP:20261205T204252Z
-SEQUENCE:2026120520
+DTSTAMP:20261207T083758Z
+SEQUENCE:2026120708
 DTSTART;TZID=America/Chicago:20260913T130000
 DTEND;TZID=America/Chicago:20260913T132000
 SUMMARY:Nutcracker: Candy Cane (Costume fitting – MANDATORY)
@@ -68,8 +68,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a954c91c24f49a28@nutcracker2026
-DTSTAMP:20261205T204252Z
-SEQUENCE:2026120520
+DTSTAMP:20261207T083758Z
+SEQUENCE:2026120708
 DTSTART;TZID=America/Chicago:20260919T150000
 DTEND;TZID=America/Chicago:20260919T160000
 SUMMARY:Nutcracker: Candy Cane
@@ -89,8 +89,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:491383840784054c@nutcracker2026
-DTSTAMP:20261205T204252Z
-SEQUENCE:2026120520
+DTSTAMP:20261207T083758Z
+SEQUENCE:2026120708
 DTSTART;TZID=America/Chicago:20260926T150000
 DTEND;TZID=America/Chicago:20260926T160000
 SUMMARY:Nutcracker: Candy Cane
@@ -110,8 +110,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9de2eff08c341bfb@nutcracker2026
-DTSTAMP:20261205T204252Z
-SEQUENCE:2026120520
+DTSTAMP:20261207T083758Z
+SEQUENCE:2026120708
 DTSTART;TZID=America/Chicago:20261002T163000
 DTEND;TZID=America/Chicago:20261002T183000
 SUMMARY:Nutcracker: Fittings\, As Called (Costume fitting – as called)
@@ -132,8 +132,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e8407b0b9ebc50ce@nutcracker2026
-DTSTAMP:20261205T204252Z
-SEQUENCE:2026120520
+DTSTAMP:20261207T083758Z
+SEQUENCE:2026120708
 DTSTART;TZID=America/Chicago:20261003T150000
 DTEND;TZID=America/Chicago:20261003T160000
 SUMMARY:Nutcracker: Candy Cane
@@ -153,8 +153,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3f4c79e65250d414@nutcracker2026
-DTSTAMP:20261205T204252Z
-SEQUENCE:2026120520
+DTSTAMP:20261207T083758Z
+SEQUENCE:2026120708
 DTSTART;TZID=America/Chicago:20261010T150000
 DTEND;TZID=America/Chicago:20261010T160000
 SUMMARY:Nutcracker: Candy Cane
@@ -174,8 +174,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7ce9e9dfe659d406@nutcracker2026
-DTSTAMP:20261205T204252Z
-SEQUENCE:2026120520
+DTSTAMP:20261207T083758Z
+SEQUENCE:2026120708
 DTSTART;TZID=America/Chicago:20261017T150000
 DTEND;TZID=America/Chicago:20261017T160000
 SUMMARY:Nutcracker: Candy Cane
@@ -195,8 +195,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bc3c2c01682486c2@nutcracker2026
-DTSTAMP:20261205T204252Z
-SEQUENCE:2026120520
+DTSTAMP:20261207T083758Z
+SEQUENCE:2026120708
 DTSTART;TZID=America/Chicago:20261031T150000
 DTEND;TZID=America/Chicago:20261031T160000
 SUMMARY:Nutcracker: Candy Cane
@@ -216,8 +216,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bd0cd9ee4613f889@nutcracker2026
-DTSTAMP:20261205T204252Z
-SEQUENCE:2026120520
+DTSTAMP:20261207T083758Z
+SEQUENCE:2026120708
 DTSTART;TZID=America/Chicago:20261107T150000
 DTEND;TZID=America/Chicago:20261107T160000
 SUMMARY:Nutcracker: Candy Cane
@@ -237,8 +237,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1ff45a436a7afd22@nutcracker2026
-DTSTAMP:20261205T204252Z
-SEQUENCE:2026120520
+DTSTAMP:20261207T083758Z
+SEQUENCE:2026120708
 DTSTART;TZID=America/Chicago:20261114T150000
 DTEND;TZID=America/Chicago:20261114T160000
 SUMMARY:Nutcracker: Candy Cane
@@ -258,8 +258,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:779c336b1126b250@nutcracker2026
-DTSTAMP:20261205T204252Z
-SEQUENCE:2026120520
+DTSTAMP:20261207T083758Z
+SEQUENCE:2026120708
 DTSTART;TZID=America/Chicago:20261121T150000
 DTEND;TZID=America/Chicago:20261121T160000
 SUMMARY:Nutcracker: Candy Cane
@@ -279,8 +279,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c75edb4e9dc9bc8f@nutcracker2026
-DTSTAMP:20261205T204252Z
-SEQUENCE:2026120520
+DTSTAMP:20261207T083758Z
+SEQUENCE:2026120708
 DTSTART;TZID=America/Chicago:20261205T130000
 DTEND;TZID=America/Chicago:20261205T140000
 SUMMARY:Nutcracker: Candy Cane AT SHUFFLES (Mandatory – w/ Company)
@@ -300,8 +300,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:51d9878934ef49ed@nutcracker2026
-DTSTAMP:20261205T204252Z
-SEQUENCE:2026120520
+DTSTAMP:20261207T083758Z
+SEQUENCE:2026120708
 DTSTART;TZID=America/Chicago:20261207T174500
 DTEND;TZID=America/Chicago:20261207T191500
 SUMMARY:Nutcracker: Spacing Rehearsal Both Casts – Coffee\, Tea\, Candy
@@ -325,8 +325,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1dcaa42c2b7aab54@nutcracker2026
-DTSTAMP:20261205T204252Z
-SEQUENCE:2026120520
+DTSTAMP:20261207T083758Z
+SEQUENCE:2026120708
 DTSTART;TZID=America/Chicago:20261210T193000
 DTEND;TZID=America/Chicago:20261210T205000
 SUMMARY:Nutcracker: Cast B Dress Rehearsal (In Performance Costumes\, Hai
@@ -381,8 +381,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e09f67ae37876132@nutcracker2026
-DTSTAMP:20261205T204252Z
-SEQUENCE:2026120520
+DTSTAMP:20261207T083758Z
+SEQUENCE:2026120708
 DTSTART;TZID=America/Chicago:20261210T210000
 DTEND;TZID=America/Chicago:20261210T213000
 SUMMARY:Nutcracker: Cast B Dress Rehearsal (In Performance Costumes\, Hai
@@ -436,38 +436,38 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f6db7178636dcde3@nutcracker2026
-DTSTAMP:20261205T204252Z
-SEQUENCE:2026120520
-DTSTART;TZID=America/Chicago:20261211T101500
+DTSTAMP:20261207T083758Z
+SEQUENCE:2026120708
+DTSTART;TZID=America/Chicago:20261211T100000
 DTEND;TZID=America/Chicago:20261211T114500
 SUMMARY:Nutcracker: Cast B School Show @ 10:30 AM – ACT II Cast B (Hot 
  Chocolate\, Tea\, Candy Cane\, Flowers) (Mandatory – Production Week)
 LOCATION:Robinson Center
-DESCRIPTION:*** THIS DAY ***\nCALL TIME 10:15 AM — be checked in and ba
- ckstage by then. ARRIVE BY 10:00 AM.\nOn stage: 11:05 AM–11:45 AM.\nAC
- T II Student Matinee Performance (to recorded sound)\; NO COFFEE\, BON B
- ON\, ANGELS.\nMANDATORY — production week.\n\n*** STANDING RULES ***\n
- BA: Call Time is the time dancers should be check-in and backstage - Arr
- ive 15 minutes before Call Time.\nBA: Mandatory Rehearsals (1st Rehearsa
- l\, Rehearsals after Thanksgiving and Production Week Rehearsals and Per
- formances).\nAll Casts are called unless a cast is named.\nSUBJECT TO CH
- ANGE — the BA master schedule\, the weekly BA emails and the BA portal
-  are the official source. Master: https://docs.google.com/spreadsheets/d
- /1xWFCPfY5m0aK9d5dnxvALNre-6-N7Cl0kkw24rvm6cE/\n\n*** COSTUME / HAIR / M
- AKEUP — Candy Cane ***\nRussian Candy Cane — Costume (you provide): 
- Pink Seamless Tights\, Flesh-tone camisole leotard\; Shoes: Pink Ballet 
- Shoes *Dancers of Color may wear flesh-tone ballet shoes\; Makeup: Full 
- Stage Makeup - Mascara Only OK\; Hair: High Bun\, No Part\; Prop (BA pro
- vides): Hoop\nFull Stage Makeup Instruction Sheet:\n• Apply foundation
-  and powder matching skintone\n• Light skin tone eye shadow over entir
- e eye\n• Dark brown eye shadow over crease\n• Medium brown eye shado
- w blended over brown\n• Black fake eyelashes (note: apply mascara to o
- wn lashes before application of fake lashes)\n• Apply eyeliner after l
- ashes dry\n• Blush on the cheeks (be sure to apply plenty so dancer do
- esn’t look washed out in the stage lights)\n• Brown or tan on contou
- r cheekbones\, hairline\n• Use a brow pencil (or eyeshadow) to darken 
- the eyebrows\n• Red or Dark Red Lipstick\nDancers of Color may wear fl
- esh tone tights and flesh tone ballet shoes.\nCostume Care Guidelines:\n
+DESCRIPTION:*** THIS DAY ***\nCALL TIME 10:00 AM — be checked in and ba
+ ckstage by then. ARRIVE BY 9:45 AM.\nOn stage: 11:05 AM–11:45 AM.\nACT
+  II Student Matinee Performance (to recorded sound)\; NO COFFEE\, BON BO
+ N\, ANGELS.\nMANDATORY — production week.\n\n*** STANDING RULES ***\nB
+ A: Call Time is the time dancers should be check-in and backstage - Arri
+ ve 15 minutes before Call Time.\nBA: Mandatory Rehearsals (1st Rehearsal
+ \, Rehearsals after Thanksgiving and Production Week Rehearsals and Perf
+ ormances).\nAll Casts are called unless a cast is named.\nSUBJECT TO CHA
+ NGE — the BA master schedule\, the weekly BA emails and the BA portal 
+ are the official source. Master: https://docs.google.com/spreadsheets/d/
+ 1xWFCPfY5m0aK9d5dnxvALNre-6-N7Cl0kkw24rvm6cE/\n\n*** COSTUME / HAIR / MA
+ KEUP — Candy Cane ***\nRussian Candy Cane — Costume (you provide): P
+ ink Seamless Tights\, Flesh-tone camisole leotard\; Shoes: Pink Ballet S
+ hoes *Dancers of Color may wear flesh-tone ballet shoes\; Makeup: Full S
+ tage Makeup - Mascara Only OK\; Hair: High Bun\, No Part\; Prop (BA prov
+ ides): Hoop\nFull Stage Makeup Instruction Sheet:\n• Apply foundation 
+ and powder matching skintone\n• Light skin tone eye shadow over entire
+  eye\n• Dark brown eye shadow over crease\n• Medium brown eye shadow
+  blended over brown\n• Black fake eyelashes (note: apply mascara to ow
+ n lashes before application of fake lashes)\n• Apply eyeliner after la
+ shes dry\n• Blush on the cheeks (be sure to apply plenty so dancer doe
+ sn’t look washed out in the stage lights)\n• Brown or tan on contour
+  cheekbones\, hairline\n• Use a brow pencil (or eyeshadow) to darken t
+ he eyebrows\n• Red or Dark Red Lipstick\nDancers of Color may wear fle
+ sh tone tights and flesh tone ballet shoes.\nCostume Care Guidelines:\n
  • Handle costume pieces with care while changing to prevent damage to 
  delicate fabrics\n• Promptly notify Ballet Arkansas in the event of co
  stume damage at the point of discovery\, no matter how significant\n• 
@@ -493,8 +493,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5380072021dcaccb@nutcracker2026
-DTSTAMP:20261205T204252Z
-SEQUENCE:2026120520
+DTSTAMP:20261207T083758Z
+SEQUENCE:2026120708
 DTSTART;TZID=America/Chicago:20261212T144500
 DTEND;TZID=America/Chicago:20261212T162000
 SUMMARY:Nutcracker: Cast B @ 2:30 PM – ACT II Cast B (Mandatory – Pro
@@ -549,8 +549,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aefc6044822e2fcb@nutcracker2026
-DTSTAMP:20261205T204252Z
-SEQUENCE:2026120520
+DTSTAMP:20261207T083758Z
+SEQUENCE:2026120708
 DTSTART;TZID=America/Chicago:20261212T194500
 DTEND;TZID=America/Chicago:20261212T212000
 SUMMARY:Nutcracker: Cast B @ 7:30PM – ACT II Cast B (Mandatory – Prod
